@@ -1,10 +1,23 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "29/11/2026, 3:11:12 pm",
+  "updatedAt": "29/11/2026, 3:21:27 pm",
   "total_matches": 8,
   "live_matches": 6,
   "matches": [
+    {
+      "match_id": "1090557244_ENG",
+      "event_name": "Sail GP 2026",
+      "match_name": "Mubadala Abu Dhabi Sail GP - Day 2 - 29 Nov 2026 [ENG]",
+      "status": "Live",
+      "category": "Sailing",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030172/1795785613593736_Sail-GP_Mubadala-Abu-Dhabi_Day-2_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48"
+    },
     {
       "match_id": "1090557266_ENG",
       "event_name": "ACC Men's Asia Cup Rising Stars 2026",
@@ -69,19 +82,6 @@
       "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795988406~acl=/*~id=76796912416855974260176820226155~hmac=659588175186110dcfb57c912cb3b500c28bfc470417d6bf1f39c5dbef376074",
       "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795988406~acl=/*~id=76796912416855974260176820226155~hmac=659588175186110dcfb57c912cb3b500c28bfc470417d6bf1f39c5dbef376074",
       "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795988406~acl=/*~id=76796912416855974260176820226155~hmac=659588175186110dcfb57c912cb3b500c28bfc470417d6bf1f39c5dbef376074"
-    },
-    {
-      "match_id": "1090557244_ENG",
-      "event_name": "Sail GP 2026",
-      "match_name": "Mubadala Abu Dhabi Sail GP - Day 2 - 29 Nov 2026 [ENG]",
-      "status": "Live",
-      "category": "Sailing",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030172/1795785613593736_Sail-GP_Mubadala-Abu-Dhabi_Day-2_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795988406~acl=/*~id=76796912416855974260176820226155~hmac=659588175186110dcfb57c912cb3b500c28bfc470417d6bf1f39c5dbef376074",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795988406~acl=/*~id=76796912416855974260176820226155~hmac=659588175186110dcfb57c912cb3b500c28bfc470417d6bf1f39c5dbef376074",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795988406~acl=/*~id=76796912416855974260176820226155~hmac=659588175186110dcfb57c912cb3b500c28bfc470417d6bf1f39c5dbef376074"
     },
     {
       "match_id": "1090547508",
