@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "29/11/2026, 11:23:29 am",
+  "updatedAt": "29/11/2026, 11:28:35 am",
   "total_matches": 9,
   "live_matches": 6,
   "matches": [
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c"
     },
     {
       "match_id": "1090557079_TAM",
@@ -53,9 +53,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "TAMIL",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c"
     },
     {
       "match_id": "1090557079_TEL",
@@ -66,9 +66,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "TELUGU",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c"
     },
     {
       "match_id": "1090557079_KAN",
@@ -79,9 +79,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "KANNADA",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795974453~acl=/*~id=71585713075690954620971200674708~hmac=1ddeb4a7c65df4614fa57a75d1e07c42172b48da0fdba24c06c2e44146d4fc68"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795975064~acl=/*~id=20077065410866269783573718993137~hmac=0849dc65fe2fadd360d5424914a5da7b0bc5ac1b5be2639771ebc386380fac0c"
     },
     {
       "match_id": "1090557192",
