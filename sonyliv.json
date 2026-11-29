@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "29/11/2026, 8:50:52 pm",
+  "updatedAt": "29/11/2026, 8:54:13 pm",
   "total_matches": 9,
   "live_matches": 8,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029521/1795039582000388_ISL26_EBFC_vs_Mohun_Bagan_Super_Giant_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796013727~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b8d38f0c073761bf3c05dfc4fb2ab003552fb5e66ab5a2d3845e67ebdac7c3ba",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796013727~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b8d38f0c073761bf3c05dfc4fb2ab003552fb5e66ab5a2d3845e67ebdac7c3ba",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796013727~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b8d38f0c073761bf3c05dfc4fb2ab003552fb5e66ab5a2d3845e67ebdac7c3ba"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796015538~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=15bcc1f479674b40e9455bcc56d7d6b032e3a1fc30adbb0d3a8352011753422c",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796015538~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=15bcc1f479674b40e9455bcc56d7d6b032e3a1fc30adbb0d3a8352011753422c",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796015538~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=15bcc1f479674b40e9455bcc56d7d6b032e3a1fc30adbb0d3a8352011753422c"
     },
     {
       "match_id": "1090557266_ENG",
