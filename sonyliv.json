@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "29/11/2026, 3:23:41 pm",
+  "updatedAt": "29/11/2026, 3:33:54 pm",
   "total_matches": 8,
   "live_matches": 6,
   "matches": [
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab"
     },
     {
       "match_id": "1090557266_HIN",
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab"
     },
     {
       "match_id": "1090557266_TAM",
@@ -53,9 +53,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "TAMIL",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab"
     },
     {
       "match_id": "1090557266_TEL",
@@ -66,9 +66,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "TELUGU",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab"
     },
     {
       "match_id": "1090557266_KAN",
@@ -79,9 +79,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "KANNADA",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795989623~acl=/*~id=35906925044285901035147696432231~hmac=c95a712ef3d5c9947928183370df9e7ce7e8747b70c8951a4a629f8235285bab"
     },
     {
       "match_id": "1090547508",
