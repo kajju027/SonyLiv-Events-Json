@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "29/11/2026, 8:16:17 am",
+  "updatedAt": "29/11/2026, 8:24:47 am",
   "total_matches": 9,
   "live_matches": 6,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "LIV",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795968822~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=33526c2ab6a5cb5525d632d356ae84c71fb0a9c2c56321bcd0cde8c21c4525aa",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795968822~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=33526c2ab6a5cb5525d632d356ae84c71fb0a9c2c56321bcd0cde8c21c4525aa",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795968822~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=33526c2ab6a5cb5525d632d356ae84c71fb0a9c2c56321bcd0cde8c21c4525aa"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795970518~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e97867ce47cffae1bcc6926cf21eef1d1142ae97092528dbd84b0f73b1bb74ce",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795970518~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e97867ce47cffae1bcc6926cf21eef1d1142ae97092528dbd84b0f73b1bb74ce",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795970518~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e97867ce47cffae1bcc6926cf21eef1d1142ae97092528dbd84b0f73b1bb74ce"
     },
     {
       "match_id": "1090557079_ENG",
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795968822~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=33526c2ab6a5cb5525d632d356ae84c71fb0a9c2c56321bcd0cde8c21c4525aa",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795968822~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=33526c2ab6a5cb5525d632d356ae84c71fb0a9c2c56321bcd0cde8c21c4525aa",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795968822~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=33526c2ab6a5cb5525d632d356ae84c71fb0a9c2c56321bcd0cde8c21c4525aa"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795970518~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e97867ce47cffae1bcc6926cf21eef1d1142ae97092528dbd84b0f73b1bb74ce",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795970518~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e97867ce47cffae1bcc6926cf21eef1d1142ae97092528dbd84b0f73b1bb74ce",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795970518~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e97867ce47cffae1bcc6926cf21eef1d1142ae97092528dbd84b0f73b1bb74ce"
     },
     {
       "match_id": "1090557079_HIN",
