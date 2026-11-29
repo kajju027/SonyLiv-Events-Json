@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "29/11/2026, 3:44:10 pm",
+  "updatedAt": "29/11/2026, 3:52:08 pm",
   "total_matches": 8,
   "live_matches": 6,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030172/1795785613593736_Sail-GP_Mubadala-Abu-Dhabi_Day-2_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795997613~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5c5cd765554574144775223de8d91721defc4710e652e76f7b2373366d36a99e",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795997613~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5c5cd765554574144775223de8d91721defc4710e652e76f7b2373366d36a99e",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795997613~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5c5cd765554574144775223de8d91721defc4710e652e76f7b2373366d36a99e"
     },
     {
       "match_id": "1090557266_ENG",
