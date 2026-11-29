@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "29/11/2026, 6:17:21 pm",
+  "updatedAt": "29/11/2026, 6:22:29 pm",
   "total_matches": 10,
   "live_matches": 8,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796004829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2249ef790bc7b75c1bd296c808470a05276002f5a6645a0eee66e6e08cbaf5f0",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796004829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2249ef790bc7b75c1bd296c808470a05276002f5a6645a0eee66e6e08cbaf5f0",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796004829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2249ef790bc7b75c1bd296c808470a05276002f5a6645a0eee66e6e08cbaf5f0"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796006511~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=182a28b4d7702f9653dc642f6951eea13b92aa896ebcd4d33ba8eec798e892c1",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796006511~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=182a28b4d7702f9653dc642f6951eea13b92aa896ebcd4d33ba8eec798e892c1",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796006511~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=182a28b4d7702f9653dc642f6951eea13b92aa896ebcd4d33ba8eec798e892c1"
     },
     {
       "match_id": "1090557266_ENG",
