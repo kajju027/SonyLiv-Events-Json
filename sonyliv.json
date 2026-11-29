@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "29/11/2026, 5:24:18 pm",
+  "updatedAt": "29/11/2026, 5:26:11 pm",
   "total_matches": 11,
   "live_matches": 9,
   "matches": [
-    {
-      "match_id": "1090557249_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "FC Goa vs Kerala Blasters FC - 29 Nov 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796001229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=21d57ae57ca266a2dfab953820e41ef2f5e401f0aaff97727fb201a482bbd0e4",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796001229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=21d57ae57ca266a2dfab953820e41ef2f5e401f0aaff97727fb201a482bbd0e4",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796001229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=21d57ae57ca266a2dfab953820e41ef2f5e401f0aaff97727fb201a482bbd0e4"
-    },
     {
       "match_id": "1090557244_ENG",
       "event_name": "Sail GP 2026",
@@ -27,9 +14,22 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030172/1795785613593736_Sail-GP_Mubadala-Abu-Dhabi_Day-2_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1796001229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=21d57ae57ca266a2dfab953820e41ef2f5e401f0aaff97727fb201a482bbd0e4",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1796001229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=21d57ae57ca266a2dfab953820e41ef2f5e401f0aaff97727fb201a482bbd0e4",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1796001229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=21d57ae57ca266a2dfab953820e41ef2f5e401f0aaff97727fb201a482bbd0e4"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1796003030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b7dc1e101fb16628a7d787da07a2d28e030a92c86c9ae1939d2d08170c29bce",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1796003030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b7dc1e101fb16628a7d787da07a2d28e030a92c86c9ae1939d2d08170c29bce",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1796003030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b7dc1e101fb16628a7d787da07a2d28e030a92c86c9ae1939d2d08170c29bce"
+    },
+    {
+      "match_id": "1090557249_ENG",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "FC Goa vs Kerala Blasters FC - 29 Nov 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796003031~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f0398ecba39ec6b366b8b350c950c726135811a6f1e6ba54aa7dd295533ff5d3",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796003031~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f0398ecba39ec6b366b8b350c950c726135811a6f1e6ba54aa7dd295533ff5d3",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796003031~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f0398ecba39ec6b366b8b350c950c726135811a6f1e6ba54aa7dd295533ff5d3"
     },
     {
       "match_id": "1090557266_ENG",
