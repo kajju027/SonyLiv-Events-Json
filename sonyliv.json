@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "29/11/2026, 7:18:43 pm",
-  "total_matches": 10,
-  "live_matches": 9,
+  "updatedAt": "29/11/2026, 7:23:51 pm",
+  "total_matches": 9,
+  "live_matches": 8,
   "matches": [
-    {
-      "match_id": "live_2120299_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "FC Goa vs Kerala Blasters FC [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Network",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796008399~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c6b320772235d5b6b00d85fde970fcf813b7d4325d4a8ae3b62374d8c346044",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796008399~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c6b320772235d5b6b00d85fde970fcf813b7d4325d4a8ae3b62374d8c346044",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796008399~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c6b320772235d5b6b00d85fde970fcf813b7d4325d4a8ae3b62374d8c346044"
-    },
     {
       "match_id": "1090557252_ENG",
       "event_name": "MG Indian Super League 2026-27",
@@ -27,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029521/1795039582000388_ISL26_EBFC_vs_Mohun_Bagan_Super_Giant_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796008399~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c6b320772235d5b6b00d85fde970fcf813b7d4325d4a8ae3b62374d8c346044",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796008399~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c6b320772235d5b6b00d85fde970fcf813b7d4325d4a8ae3b62374d8c346044",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796008399~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c6b320772235d5b6b00d85fde970fcf813b7d4325d4a8ae3b62374d8c346044"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796010162~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b93bd14d2471eef6d14910fcbb394eb09392fc812fdc39b1c2984eeb79a0c0e",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796010162~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b93bd14d2471eef6d14910fcbb394eb09392fc812fdc39b1c2984eeb79a0c0e",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796010162~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b93bd14d2471eef6d14910fcbb394eb09392fc812fdc39b1c2984eeb79a0c0e"
     },
     {
       "match_id": "1090557266_ENG",
