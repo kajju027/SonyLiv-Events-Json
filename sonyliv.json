@@ -1,10 +1,23 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "29/11/2026, 6:47:27 am",
+  "updatedAt": "29/11/2026, 6:53:58 am",
   "total_matches": 9,
   "live_matches": 6,
   "matches": [
+    {
+      "match_id": "1090557104_ENG",
+      "event_name": "DP World Tour",
+      "match_name": "BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG]",
+      "status": "Live",
+      "category": "Golf",
+      "digital_broadcast": "LIV",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795965186~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6ff5022463359fda88c68e669cb0c141d70b0c9076f3cbc1fc6dd170e758372f",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795965186~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6ff5022463359fda88c68e669cb0c141d70b0c9076f3cbc1fc6dd170e758372f",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795965186~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6ff5022463359fda88c68e669cb0c141d70b0c9076f3cbc1fc6dd170e758372f"
+    },
     {
       "match_id": "1090557079_ENG",
       "event_name": "India Tour of New Zealand 2026",
@@ -14,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795963428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=425cf9cd7f8bd4f5af1f471691d83dd5f8f3a494e4deff764e5cb3a45afac84d",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795963428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=425cf9cd7f8bd4f5af1f471691d83dd5f8f3a494e4deff764e5cb3a45afac84d",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795963428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=425cf9cd7f8bd4f5af1f471691d83dd5f8f3a494e4deff764e5cb3a45afac84d"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795965186~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6ff5022463359fda88c68e669cb0c141d70b0c9076f3cbc1fc6dd170e758372f",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795965186~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6ff5022463359fda88c68e669cb0c141d70b0c9076f3cbc1fc6dd170e758372f",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795965186~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6ff5022463359fda88c68e669cb0c141d70b0c9076f3cbc1fc6dd170e758372f"
     },
     {
       "match_id": "1090557079_HIN",
@@ -69,19 +82,6 @@
       "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795958018~acl=/*~id=75411218672624246360581499529211~hmac=e47c0f6ba127e276210f19df3f8241b934e429baad3f35a689138f67ecfcaa46",
       "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795958018~acl=/*~id=75411218672624246360581499529211~hmac=e47c0f6ba127e276210f19df3f8241b934e429baad3f35a689138f67ecfcaa46",
       "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795958018~acl=/*~id=75411218672624246360581499529211~hmac=e47c0f6ba127e276210f19df3f8241b934e429baad3f35a689138f67ecfcaa46"
-    },
-    {
-      "match_id": "1090557104_ENG",
-      "event_name": "DP World Tour",
-      "match_name": "BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG]",
-      "status": "Live",
-      "category": "Golf",
-      "digital_broadcast": "LIV",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795958018~acl=/*~id=75411218672624246360581499529211~hmac=e47c0f6ba127e276210f19df3f8241b934e429baad3f35a689138f67ecfcaa46",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795958018~acl=/*~id=75411218672624246360581499529211~hmac=e47c0f6ba127e276210f19df3f8241b934e429baad3f35a689138f67ecfcaa46",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795958018~acl=/*~id=75411218672624246360581499529211~hmac=e47c0f6ba127e276210f19df3f8241b934e429baad3f35a689138f67ecfcaa46"
     },
     {
       "match_id": "1090557192",
