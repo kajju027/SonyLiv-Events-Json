@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "30/11/2026, 9:12:42 pm",
+  "updatedAt": "30/11/2026, 9:23:10 pm",
   "total_matches": 5,
   "live_matches": 2,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029522/1795034422000879_ISL26_NorthEast_United_FC_vs_Punjab_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive3011/ENG/master.m3u8?hdnea=exp=1796101951~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=14027ec8166385b136a4edbd95aedee11d485037a0b8a32666e0d26bbb433b69",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive3011/ENG/master.m3u8?hdnea=exp=1796101951~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=14027ec8166385b136a4edbd95aedee11d485037a0b8a32666e0d26bbb433b69",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive3011/ENG/master.m3u8?hdnea=exp=1796101951~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=14027ec8166385b136a4edbd95aedee11d485037a0b8a32666e0d26bbb433b69"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive3011/ENG/master.m3u8?hdnea=exp=1796103711~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=67d2162d4382394ae4007c6bcee34f41e6a0013d6f1aaa285a39902a234bab29",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive3011/ENG/master.m3u8?hdnea=exp=1796103711~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=67d2162d4382394ae4007c6bcee34f41e6a0013d6f1aaa285a39902a234bab29",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive3011/ENG/master.m3u8?hdnea=exp=1796103711~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=67d2162d4382394ae4007c6bcee34f41e6a0013d6f1aaa285a39902a234bab29"
     },
     {
       "match_id": "1090557411_HIN",
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029522/1795034422000879_ISL26_NorthEast_United_FC_vs_Punjab_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796096555~acl=/*~id=89931515259735712101559464654268~hmac=5f1af2971ad271e3b59513be376497f50215205bcc2c923866e0f0c0f1f3b6b4",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796096555~acl=/*~id=89931515259735712101559464654268~hmac=5f1af2971ad271e3b59513be376497f50215205bcc2c923866e0f0c0f1f3b6b4",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796096555~acl=/*~id=89931515259735712101559464654268~hmac=5f1af2971ad271e3b59513be376497f50215205bcc2c923866e0f0c0f1f3b6b4"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796097161~acl=/*~id=43895264628985182080007488330638~hmac=1473690eb53031c9c458c8c628412f2ebfc43b73616bd76047f085094a967ddd",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796097161~acl=/*~id=43895264628985182080007488330638~hmac=1473690eb53031c9c458c8c628412f2ebfc43b73616bd76047f085094a967ddd",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796097161~acl=/*~id=43895264628985182080007488330638~hmac=1473690eb53031c9c458c8c628412f2ebfc43b73616bd76047f085094a967ddd"
     },
     {
       "match_id": "1090557668",
