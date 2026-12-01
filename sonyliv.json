@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "1/12/2026, 7:20:01 am",
+  "updatedAt": "1/12/2026, 7:25:09 am",
   "total_matches": 7,
   "live_matches": 5,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796137946~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b8a33169f4dc7966ea1442358af9281985698ce5f2047d8755699b34719043d",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796137946~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b8a33169f4dc7966ea1442358af9281985698ce5f2047d8755699b34719043d",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796137946~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b8a33169f4dc7966ea1442358af9281985698ce5f2047d8755699b34719043d"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796139832~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=05e32e7eb55042e1a50e24b7ba5a0db7465903cfb57052c7570cebe3f0229104",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796139832~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=05e32e7eb55042e1a50e24b7ba5a0db7465903cfb57052c7570cebe3f0229104",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796139832~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=05e32e7eb55042e1a50e24b7ba5a0db7465903cfb57052c7570cebe3f0229104"
     },
     {
       "match_id": "1090557608_HIN",
