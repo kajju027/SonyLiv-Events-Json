@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "3/12/2026, 9:39:36 am",
+  "updatedAt": "3/12/2026, 9:44:45 am",
   "total_matches": 8,
   "live_matches": 1,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "LIV",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796028832079818_DP-World_27_Australian-Open_Day-1_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Golf_Cap0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796313670~acl=/*~id=60431940740673370298657543541058~hmac=e395c528b50b3834cd92ed3c17e2134315f35dee4c7a40da958098ad50cd377a",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Golf_Cap0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796313670~acl=/*~id=60431940740673370298657543541058~hmac=e395c528b50b3834cd92ed3c17e2134315f35dee4c7a40da958098ad50cd377a",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Golf_Cap0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796313670~acl=/*~id=60431940740673370298657543541058~hmac=e395c528b50b3834cd92ed3c17e2134315f35dee4c7a40da958098ad50cd377a"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Golf_Cap0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796314277~acl=/*~id=24313039329227329748592215649256~hmac=6adcee74e0b8bea402da5f0edd1845e642df39fd50011e0e4c2262057bcf5211",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Golf_Cap0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796314277~acl=/*~id=24313039329227329748592215649256~hmac=6adcee74e0b8bea402da5f0edd1845e642df39fd50011e0e4c2262057bcf5211",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Golf_Cap0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796314277~acl=/*~id=24313039329227329748592215649256~hmac=6adcee74e0b8bea402da5f0edd1845e642df39fd50011e0e4c2262057bcf5211"
     },
     {
       "match_id": "1090557870",
