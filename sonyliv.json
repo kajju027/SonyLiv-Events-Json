@@ -1,17 +1,17 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "3/12/2026, 7:55:12 pm",
+  "updatedAt": "3/12/2026, 8:11:18 pm",
   "total_matches": 8,
   "live_matches": 1,
   "matches": [
     {
-      "match_id": "1090557876_ENG",
+      "match_id": "live_2120301_ENG",
       "event_name": "DP World Tour",
-      "match_name": "Nedbank Golf Challenge - Day 1 - 3 Dec 2026 [ENG]",
+      "match_name": "Nedbank Golf Challenge - Day 1 [ENG]",
       "status": "Live",
-      "category": "Golf",
-      "digital_broadcast": "LIV",
+      "category": "Sports",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029107096818_DP-World_27_Nedbank-Golf-Challenge_landscape_thumb.jpg",
       "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/master.m3u8?hdnea=exp=1796357610~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=fc5d6f585dd8bb9fa133829a17b2386f3bf62eb5d6b0cd1ceca40cd19e600f71",
