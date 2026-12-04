@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "4/12/2026, 7:43:51 pm",
+  "updatedAt": "4/12/2026, 7:54:04 pm",
   "total_matches": 15,
   "live_matches": 5,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 1",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030529/1796281664543456_Zuffa-Boxing_Prelim-Main-Card_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796443979~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a66126f1462aa5f3cea230e18ab6cac8cbb87d60454c903a00612a78eaa05c8a",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796443979~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a66126f1462aa5f3cea230e18ab6cac8cbb87d60454c903a00612a78eaa05c8a",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796443979~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a66126f1462aa5f3cea230e18ab6cac8cbb87d60454c903a00612a78eaa05c8a"
     },
     {
       "match_id": "1090557879_ENG",
@@ -27,9 +27,9 @@
       "digital_broadcast": "LIV",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796443979~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a66126f1462aa5f3cea230e18ab6cac8cbb87d60454c903a00612a78eaa05c8a",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796443979~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a66126f1462aa5f3cea230e18ab6cac8cbb87d60454c903a00612a78eaa05c8a",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796443979~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a66126f1462aa5f3cea230e18ab6cac8cbb87d60454c903a00612a78eaa05c8a"
     },
     {
       "match_id": "1090557894_ENG",
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive0412/ENG/master.m3u8?hdnea=exp=1796442216~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e46c9221b8cbdd00c52914e6d8bc270b38237341104af2f61bf107a6daa00aba"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive0412/ENG/master.m3u8?hdnea=exp=1796443980~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b012c37074ae88220cd9089cf7052088e0a3bb514e9f5f6c6c43faf2152eddc9",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive0412/ENG/master.m3u8?hdnea=exp=1796443980~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b012c37074ae88220cd9089cf7052088e0a3bb514e9f5f6c6c43faf2152eddc9",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive0412/ENG/master.m3u8?hdnea=exp=1796443980~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b012c37074ae88220cd9089cf7052088e0a3bb514e9f5f6c6c43faf2152eddc9"
     },
     {
       "match_id": "1090557894_HIN",
@@ -53,9 +53,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796436722~acl=/*~id=44458539064405003162594079578994~hmac=3507e7f4ba2c56ee801c2bbdeac2e23316df97abc3800fb6c6cab75fa3806fb0",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796436722~acl=/*~id=44458539064405003162594079578994~hmac=3507e7f4ba2c56ee801c2bbdeac2e23316df97abc3800fb6c6cab75fa3806fb0",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796436722~acl=/*~id=44458539064405003162594079578994~hmac=3507e7f4ba2c56ee801c2bbdeac2e23316df97abc3800fb6c6cab75fa3806fb0"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796437333~acl=/*~id=06578464938506574017550027032169~hmac=250eec0f7ef294ebabb3681fc122ee0a8dfc45b96ef687ed3c4c2f55943af253",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796437333~acl=/*~id=06578464938506574017550027032169~hmac=250eec0f7ef294ebabb3681fc122ee0a8dfc45b96ef687ed3c4c2f55943af253",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796437333~acl=/*~id=06578464938506574017550027032169~hmac=250eec0f7ef294ebabb3681fc122ee0a8dfc45b96ef687ed3c4c2f55943af253"
     },
     {
       "match_id": "1090557894_BEN",
@@ -66,9 +66,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "BANGLA",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796436722~acl=/*~id=44458539064405003162594079578994~hmac=3507e7f4ba2c56ee801c2bbdeac2e23316df97abc3800fb6c6cab75fa3806fb0",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796436722~acl=/*~id=44458539064405003162594079578994~hmac=3507e7f4ba2c56ee801c2bbdeac2e23316df97abc3800fb6c6cab75fa3806fb0",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796436722~acl=/*~id=44458539064405003162594079578994~hmac=3507e7f4ba2c56ee801c2bbdeac2e23316df97abc3800fb6c6cab75fa3806fb0"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796437333~acl=/*~id=06578464938506574017550027032169~hmac=250eec0f7ef294ebabb3681fc122ee0a8dfc45b96ef687ed3c4c2f55943af253",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796437333~acl=/*~id=06578464938506574017550027032169~hmac=250eec0f7ef294ebabb3681fc122ee0a8dfc45b96ef687ed3c4c2f55943af253",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796437333~acl=/*~id=06578464938506574017550027032169~hmac=250eec0f7ef294ebabb3681fc122ee0a8dfc45b96ef687ed3c4c2f55943af253"
     },
     {
       "match_id": "1090557870",
