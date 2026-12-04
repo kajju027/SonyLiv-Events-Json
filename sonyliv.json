@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "4/12/2026, 1:19:56 pm",
+  "updatedAt": "4/12/2026, 1:25:02 pm",
   "total_matches": 11,
   "live_matches": 1,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "LIV",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796413668~acl=/*~id=57836594115119118932576344710395~hmac=f54434fcbb3ba72f45cc4b1b4de7a6e7606bf659f67f4dbe1a7087bf632c7f17",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796413668~acl=/*~id=57836594115119118932576344710395~hmac=f54434fcbb3ba72f45cc4b1b4de7a6e7606bf659f67f4dbe1a7087bf632c7f17",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796413668~acl=/*~id=57836594115119118932576344710395~hmac=f54434fcbb3ba72f45cc4b1b4de7a6e7606bf659f67f4dbe1a7087bf632c7f17"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796420629~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=60e00e0b8f175549f677228b34c50a65aec302850f2d73a7a20a8cc8dd276a32",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796420629~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=60e00e0b8f175549f677228b34c50a65aec302850f2d73a7a20a8cc8dd276a32",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796420629~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=60e00e0b8f175549f677228b34c50a65aec302850f2d73a7a20a8cc8dd276a32"
     },
     {
       "match_id": "1090557870",
