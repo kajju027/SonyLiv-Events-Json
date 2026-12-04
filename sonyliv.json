@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "4/12/2026, 6:21:51 pm",
+  "updatedAt": "4/12/2026, 6:26:58 pm",
   "total_matches": 13,
   "live_matches": 3,
   "matches": [
-    {
-      "match_id": "1090557879_ENG",
-      "event_name": "DP World Tour",
-      "match_name": "Nedbank Golf Challenge - Day 2 - 4 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Golf",
-      "digital_broadcast": "LIV",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796436830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3fa1b2398d3f11ac7059f027c688e00cb7642774d6c2f5a4fae64be7921e0a05",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796436830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3fa1b2398d3f11ac7059f027c688e00cb7642774d6c2f5a4fae64be7921e0a05",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796436830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3fa1b2398d3f11ac7059f027c688e00cb7642774d6c2f5a4fae64be7921e0a05"
-    },
     {
       "match_id": "1090557883_ENG",
       "event_name": "MG Indian Super League 2026-27",
@@ -27,9 +14,22 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795674509894934_ISL26_OdishaFC_vs_BengaluruFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796436830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3fa1b2398d3f11ac7059f027c688e00cb7642774d6c2f5a4fae64be7921e0a05",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796436830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3fa1b2398d3f11ac7059f027c688e00cb7642774d6c2f5a4fae64be7921e0a05",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796436830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3fa1b2398d3f11ac7059f027c688e00cb7642774d6c2f5a4fae64be7921e0a05"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796438632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=65fe49b7e5580e08ce871a82985cdb49412ecc71b89d26b7832a8bbca51a45c0",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796438632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=65fe49b7e5580e08ce871a82985cdb49412ecc71b89d26b7832a8bbca51a45c0",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796438632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=65fe49b7e5580e08ce871a82985cdb49412ecc71b89d26b7832a8bbca51a45c0"
+    },
+    {
+      "match_id": "1090557879_ENG",
+      "event_name": "DP World Tour",
+      "match_name": "Nedbank Golf Challenge - Day 2 - 4 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Golf",
+      "digital_broadcast": "LIV",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796438632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=65fe49b7e5580e08ce871a82985cdb49412ecc71b89d26b7832a8bbca51a45c0",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796438632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=65fe49b7e5580e08ce871a82985cdb49412ecc71b89d26b7832a8bbca51a45c0",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796438632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=65fe49b7e5580e08ce871a82985cdb49412ecc71b89d26b7832a8bbca51a45c0"
     },
     {
       "match_id": "1090557883_HIN",
