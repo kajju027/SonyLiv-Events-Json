@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "6/12/2026, 2:15:44 am",
+  "updatedAt": "6/12/2026, 2:20:51 am",
   "total_matches": 16,
   "live_matches": 5,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/master.m3u8?hdnea=exp=1796552026~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10c34bd930d218ff42cb7fa31d717313d2ddc0b6c36b3e945dc2ae4de33ad40d",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/master.m3u8?hdnea=exp=1796552026~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10c34bd930d218ff42cb7fa31d717313d2ddc0b6c36b3e945dc2ae4de33ad40d",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/master.m3u8?hdnea=exp=1796552026~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10c34bd930d218ff42cb7fa31d717313d2ddc0b6c36b3e945dc2ae4de33ad40d"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/master.m3u8?hdnea=exp=1796553827~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f03dcf88f4e02e08168aab8a3a6f4e411abb230cbb8ee1f848918bf0b48f3434",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/master.m3u8?hdnea=exp=1796553827~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f03dcf88f4e02e08168aab8a3a6f4e411abb230cbb8ee1f848918bf0b48f3434",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/master.m3u8?hdnea=exp=1796553827~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f03dcf88f4e02e08168aab8a3a6f4e411abb230cbb8ee1f848918bf0b48f3434"
     },
     {
       "match_id": "1090558025_HIN",
