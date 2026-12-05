@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "5/12/2026, 8:17:45 pm",
+  "updatedAt": "5/12/2026, 8:22:54 pm",
   "total_matches": 15,
   "live_matches": 4,
   "matches": [
-    {
-      "match_id": "1090557919_ENG",
-      "event_name": "DP World Tour",
-      "match_name": "Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Golf",
-      "digital_broadcast": "LIV",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/master.m3u8?hdnea=exp=1796530380~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8c68ed806e0b2280205d0c7d46dcec680fd58ad4b89422d4b765547717344c9d",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/master.m3u8?hdnea=exp=1796530380~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8c68ed806e0b2280205d0c7d46dcec680fd58ad4b89422d4b765547717344c9d",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/master.m3u8?hdnea=exp=1796530380~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8c68ed806e0b2280205d0c7d46dcec680fd58ad4b89422d4b765547717344c9d"
-    },
     {
       "match_id": "1090557961_ENG",
       "event_name": "MG Indian Super League 2026-27",
@@ -27,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796530380~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8c68ed806e0b2280205d0c7d46dcec680fd58ad4b89422d4b765547717344c9d",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796530380~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8c68ed806e0b2280205d0c7d46dcec680fd58ad4b89422d4b765547717344c9d",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796530380~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8c68ed806e0b2280205d0c7d46dcec680fd58ad4b89422d4b765547717344c9d"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796532217~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=222353c1d500235a9f957e5f78e9f63e11ea86591c52a85748c5c02e736d701d",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796532217~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=222353c1d500235a9f957e5f78e9f63e11ea86591c52a85748c5c02e736d701d",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796532217~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=222353c1d500235a9f957e5f78e9f63e11ea86591c52a85748c5c02e736d701d"
     },
     {
       "match_id": "1090557961_HIN",
@@ -56,6 +43,19 @@
       "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0512/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796525201~acl=/*~id=76744707740598634283598858351810~hmac=e0cc106ec83466806b473e7cb09d55c58032a73e77b717cc03f5a367893af701",
       "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0512/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796525201~acl=/*~id=76744707740598634283598858351810~hmac=e0cc106ec83466806b473e7cb09d55c58032a73e77b717cc03f5a367893af701",
       "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0512/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796525201~acl=/*~id=76744707740598634283598858351810~hmac=e0cc106ec83466806b473e7cb09d55c58032a73e77b717cc03f5a367893af701"
+    },
+    {
+      "match_id": "1090557919_ENG",
+      "event_name": "DP World Tour",
+      "match_name": "Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Golf",
+      "digital_broadcast": "LIV",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796525201~acl=/*~id=76744707740598634283598858351810~hmac=e0cc106ec83466806b473e7cb09d55c58032a73e77b717cc03f5a367893af701",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796525201~acl=/*~id=76744707740598634283598858351810~hmac=e0cc106ec83466806b473e7cb09d55c58032a73e77b717cc03f5a367893af701",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796525201~acl=/*~id=76744707740598634283598858351810~hmac=e0cc106ec83466806b473e7cb09d55c58032a73e77b717cc03f5a367893af701"
     },
     {
       "match_id": "1090557870",
