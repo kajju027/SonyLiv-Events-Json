@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "5/12/2026, 11:32:04 pm",
+  "updatedAt": "5/12/2026, 11:42:20 pm",
   "total_matches": 16,
   "live_matches": 5,
   "matches": [
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d"
     },
     {
       "match_id": "1090558025_TAM",
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "TAMIL",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d"
     },
     {
       "match_id": "1090558025_TEL",
@@ -53,9 +53,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "TELUGU",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d"
     },
     {
       "match_id": "1090558025_KAN",
@@ -66,9 +66,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "KANNADA",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796536731~acl=/*~id=15864810345469525489489154554515~hmac=e68423fb6e269603c4644cae2868fae13e28f4e8fe35a8fecd08b671134d663a"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796537337~acl=/*~id=54612990641697349867132230488208~hmac=301f44973d0e73f4bbbc1f9b6120c342cc2b3a1a13da93e29a4e5d70c441584d"
     },
     {
       "match_id": "1090557870",
