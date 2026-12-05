@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "5/12/2026, 9:55:01 pm",
-  "total_matches": 12,
-  "live_matches": 1,
+  "updatedAt": "5/12/2026, 10:20:47 pm",
+  "total_matches": 11,
+  "live_matches": 0,
   "matches": [
-    {
-      "match_id": "live_2120304_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Inter Kashi vs Mohun Bagan Super Giant [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Network",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796537630~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b09885f2f03b96eb49be2da4828a7f21d3833dfdc21469642d14b946cc1f79b2",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796537630~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b09885f2f03b96eb49be2da4828a7f21d3833dfdc21469642d14b946cc1f79b2",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796537630~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b09885f2f03b96eb49be2da4828a7f21d3833dfdc21469642d14b946cc1f79b2"
-    },
     {
       "match_id": "1090557870",
       "event_name": "Upcoming - Matchday 6 - UEFA Champions League 2026-27",
