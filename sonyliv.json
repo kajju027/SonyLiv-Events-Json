@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "6/12/2026, 8:13:02 pm",
-  "total_matches": 15,
-  "live_matches": 4,
+  "updatedAt": "6/12/2026, 8:23:16 pm",
+  "total_matches": 14,
+  "live_matches": 3,
   "matches": [
-    {
-      "match_id": "live_2120308_ENG",
-      "event_name": "DP World Tour",
-      "match_name": "Nedbank Golf Challenge - Day 4 [ENG]",
-      "status": "Live",
-      "category": "Sports",
-      "digital_broadcast": "Sony Sports Network",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/master.m3u8?hdnea=exp=1796616776~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10445445fda527f2bbf983ad3a3d80404d6cd2d090da5523ad01884ff09cb21f",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/master.m3u8?hdnea=exp=1796616776~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10445445fda527f2bbf983ad3a3d80404d6cd2d090da5523ad01884ff09cb21f",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/master.m3u8?hdnea=exp=1796616776~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10445445fda527f2bbf983ad3a3d80404d6cd2d090da5523ad01884ff09cb21f"
-    },
     {
       "match_id": "1090558044_ENG",
       "event_name": "MG Indian Super League 2026-27",
@@ -27,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2022316/Footlive0612/ENG/master.m3u8?hdnea=exp=1796616776~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10445445fda527f2bbf983ad3a3d80404d6cd2d090da5523ad01884ff09cb21f",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2022316/Footlive0612/ENG/master.m3u8?hdnea=exp=1796616776~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10445445fda527f2bbf983ad3a3d80404d6cd2d090da5523ad01884ff09cb21f",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2022316/Footlive0612/ENG/master.m3u8?hdnea=exp=1796616776~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10445445fda527f2bbf983ad3a3d80404d6cd2d090da5523ad01884ff09cb21f"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2022316/Footlive0612/ENG/master.m3u8?hdnea=exp=1796618550~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ffe8e21810181ed21e72bb919af134673c2bb07376fc43836e6275c912c5da04",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2022316/Footlive0612/ENG/master.m3u8?hdnea=exp=1796618550~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ffe8e21810181ed21e72bb919af134673c2bb07376fc43836e6275c912c5da04",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2022316/Footlive0612/ENG/master.m3u8?hdnea=exp=1796618550~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ffe8e21810181ed21e72bb919af134673c2bb07376fc43836e6275c912c5da04"
     },
     {
       "match_id": "1090558044_HIN",
@@ -40,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796611240~acl=/*~id=44970258446545839003800396106408~hmac=099846beeb23bc7221e1dc3e0d14165be32b1d5b3d5b0b8108ce2d75a4b00811",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796611240~acl=/*~id=44970258446545839003800396106408~hmac=099846beeb23bc7221e1dc3e0d14165be32b1d5b3d5b0b8108ce2d75a4b00811",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796611240~acl=/*~id=44970258446545839003800396106408~hmac=099846beeb23bc7221e1dc3e0d14165be32b1d5b3d5b0b8108ce2d75a4b00811"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796611848~acl=/*~id=06274103916714702226149439383671~hmac=f1dba8b6eccbc4d75fd5e323c7ad17f145a7840ad795cef9f575524eec279377",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796611848~acl=/*~id=06274103916714702226149439383671~hmac=f1dba8b6eccbc4d75fd5e323c7ad17f145a7840ad795cef9f575524eec279377",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796611848~acl=/*~id=06274103916714702226149439383671~hmac=f1dba8b6eccbc4d75fd5e323c7ad17f145a7840ad795cef9f575524eec279377"
     },
     {
       "match_id": "1090558044_TAM",
@@ -53,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "TAMIL",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796611240~acl=/*~id=44970258446545839003800396106408~hmac=099846beeb23bc7221e1dc3e0d14165be32b1d5b3d5b0b8108ce2d75a4b00811",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796611240~acl=/*~id=44970258446545839003800396106408~hmac=099846beeb23bc7221e1dc3e0d14165be32b1d5b3d5b0b8108ce2d75a4b00811",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796611240~acl=/*~id=44970258446545839003800396106408~hmac=099846beeb23bc7221e1dc3e0d14165be32b1d5b3d5b0b8108ce2d75a4b00811"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796611848~acl=/*~id=06274103916714702226149439383671~hmac=f1dba8b6eccbc4d75fd5e323c7ad17f145a7840ad795cef9f575524eec279377",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796611848~acl=/*~id=06274103916714702226149439383671~hmac=f1dba8b6eccbc4d75fd5e323c7ad17f145a7840ad795cef9f575524eec279377",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796611848~acl=/*~id=06274103916714702226149439383671~hmac=f1dba8b6eccbc4d75fd5e323c7ad17f145a7840ad795cef9f575524eec279377"
     },
     {
       "match_id": "1090558294",
