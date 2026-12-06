@@ -1,9 +1,9 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "6/12/2026, 7:21:27 pm",
-  "total_matches": 18,
-  "live_matches": 7,
+  "updatedAt": "6/12/2026, 7:24:10 pm",
+  "total_matches": 16,
+  "live_matches": 5,
   "matches": [
     {
       "match_id": "1090558044_ENG",
@@ -32,12 +32,12 @@
       "video_url": "https://sonydaime.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/master.m3u8?hdnea=exp=1796614978~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=409546f67aafd307068f7d4fea851b0ff7a07181702c0af9a2d58c8be8d27a5a"
     },
     {
-      "match_id": "1090558309_ENG",
+      "match_id": "live_2120303_ENG",
       "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [ENG]",
+      "match_name": "Kerala Blasters FC vs Churchill Brothers FC [ENG]",
       "status": "Live",
       "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg",
       "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive0612/ENG/master.m3u8?hdnea=exp=1796608178~acl=/*~id=16099159891790734830246285637437~hmac=63e0950324ec1038c962c26d00d0476c5ad05ac058e8bb632e3aa01635662618",
@@ -53,9 +53,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3"
     },
     {
       "match_id": "1090558044_TAM",
@@ -66,35 +66,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "TAMIL",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92"
-    },
-    {
-      "match_id": "1090558309_HIN",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [HIN]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92"
-    },
-    {
-      "match_id": "1090558309_MAL",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [MAL]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "MALAYALAM",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796607602~acl=/*~id=69858934618898796206223199559898~hmac=cb0701e810cb67ce5f4df422f8f0dca7abc2f349c3a4025c20c05b20cff36f92"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796608209~acl=/*~id=83621158626984437456413432196819~hmac=0999e4113e960e5767d0ef1d690c45bc74e17321c8ac159d7d1c8df9093887d3"
     },
     {
       "match_id": "1090558294",
