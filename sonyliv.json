@@ -1,49 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "6/12/2026, 9:42:19 pm",
-  "total_matches": 14,
-  "live_matches": 3,
+  "updatedAt": "6/12/2026, 9:52:33 pm",
+  "total_matches": 11,
+  "live_matches": 0,
   "matches": [
-    {
-      "match_id": "1090558044_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2022316/Footlive0612/ENG/master.m3u8?hdnea=exp=1796622236~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ab930997ac176bc8cdb86092aa56970d9f483679fea47239d5aa679eddf54a4c",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2022316/Footlive0612/ENG/master.m3u8?hdnea=exp=1796622236~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ab930997ac176bc8cdb86092aa56970d9f483679fea47239d5aa679eddf54a4c",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2022316/Footlive0612/ENG/master.m3u8?hdnea=exp=1796622236~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ab930997ac176bc8cdb86092aa56970d9f483679fea47239d5aa679eddf54a4c"
-    },
-    {
-      "match_id": "1090558044_HIN",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 [HIN]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796616705~acl=/*~id=69019245889129708171925814839407~hmac=90852b865eb049ba2e210e26422c102e75a3b668bb87273b594b743b637e69a8",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796616705~acl=/*~id=69019245889129708171925814839407~hmac=90852b865eb049ba2e210e26422c102e75a3b668bb87273b594b743b637e69a8",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796616705~acl=/*~id=69019245889129708171925814839407~hmac=90852b865eb049ba2e210e26422c102e75a3b668bb87273b594b743b637e69a8"
-    },
-    {
-      "match_id": "1090558044_TAM",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 [TAM]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "TAMIL",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796616705~acl=/*~id=69019245889129708171925814839407~hmac=90852b865eb049ba2e210e26422c102e75a3b668bb87273b594b743b637e69a8",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796616705~acl=/*~id=69019245889129708171925814839407~hmac=90852b865eb049ba2e210e26422c102e75a3b668bb87273b594b743b637e69a8",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796616705~acl=/*~id=69019245889129708171925814839407~hmac=90852b865eb049ba2e210e26422c102e75a3b668bb87273b594b743b637e69a8"
-    },
     {
       "match_id": "1090558294",
       "event_name": "Upcoming - UEFA Champions League 2026-27",
