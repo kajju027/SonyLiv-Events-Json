@@ -1,22 +1,22 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "8/12/2026, 10:51:44 pm",
-  "total_matches": 16,
-  "live_matches": 3,
+  "updatedAt": "8/12/2026, 10:54:44 pm",
+  "total_matches": 15,
+  "live_matches": 2,
   "matches": [
     {
-      "match_id": "live_2120300_ENG",
-      "event_name": "UEFA Youth League 2026-27",
-      "match_name": "Bayern Munich vs SK Slavia Praha [ENG]",
+      "match_id": "1090558089_ENG",
+      "event_name": "UEFA Champions League 2026-27",
+      "match_name": "Viking FK vs Feyenoord - 8 Dec 2026 [ENG]",
       "status": "Live",
       "category": "Football",
-      "digital_broadcast": "Sony Sports Network",
+      "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796798632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5bd274bd499b0a6796dd919193f124c306102a72b7161cab8fbe578dfaace89f",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796798632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5bd274bd499b0a6796dd919193f124c306102a72b7161cab8fbe578dfaace89f",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796798632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5bd274bd499b0a6796dd919193f124c306102a72b7161cab8fbe578dfaace89f"
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795611690867706_UCL26_Viking-FK-vs-Feyenoord_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce"
     },
     {
       "match_id": "1090558090_ENG",
@@ -27,22 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795613461477706_UCL26_Villarreal-CF-vs-Sabah-FC_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea"
-    },
-    {
-      "match_id": "1090558089_ENG",
-      "event_name": "UEFA Champions League 2026-27",
-      "match_name": "Viking FK vs Feyenoord - 8 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795611690867706_UCL26_Viking-FK-vs-Feyenoord_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce"
     },
     {
       "match_id": "1090558294",
