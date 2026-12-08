@@ -1,17 +1,17 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "8/12/2026, 8:24:06 pm",
+  "updatedAt": "8/12/2026, 8:29:27 pm",
   "total_matches": 15,
   "live_matches": 2,
   "matches": [
     {
-      "match_id": "1090558050_ENG",
+      "match_id": "live_2120299_ENG",
       "event_name": "UEFA Youth League 2026-27",
-      "match_name": "Napoli vs Club Brugge - 8 Dec 2026 [ENG]",
+      "match_name": "Napoli vs Club Brugge [ENG]",
       "status": "Live",
       "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030325/1796011736548475_UYL26_MD6_Napoli_vs_Club_Brugge_landscape_thumb.jpg",
       "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive0812/ENG/master.m3u8?hdnea=exp=1796791341~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=fbd4bb39a39e41c44da93ca8bae4db21b3d2c1d52eae169a3455d18911c609a9",
