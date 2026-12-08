@@ -1,9 +1,9 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "8/12/2026, 7:22:27 pm",
-  "total_matches": 14,
-  "live_matches": 1,
+  "updatedAt": "8/12/2026, 7:57:31 pm",
+  "total_matches": 15,
+  "live_matches": 2,
   "matches": [
     {
       "match_id": "1090558050_ENG",
@@ -14,9 +14,22 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030325/1796011736548475_UYL26_MD6_Napoli_vs_Club_Brugge_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive0812/ENG/master.m3u8?hdnea=exp=1796787792~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5787e399aeda7e50df25d15c0e8b83598cf678b9e0d071d50d0152e29e0b65fb",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive0812/ENG/master.m3u8?hdnea=exp=1796787792~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5787e399aeda7e50df25d15c0e8b83598cf678b9e0d071d50d0152e29e0b65fb",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive0812/ENG/master.m3u8?hdnea=exp=1796787792~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5787e399aeda7e50df25d15c0e8b83598cf678b9e0d071d50d0152e29e0b65fb"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive0812/ENG/master.m3u8?hdnea=exp=1796789603~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e7af0b10df73fd17ecd8c547fc578d94f46c1069b1c8b4f863e69bbe0b67b17c",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive0812/ENG/master.m3u8?hdnea=exp=1796789603~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e7af0b10df73fd17ecd8c547fc578d94f46c1069b1c8b4f863e69bbe0b67b17c",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive0812/ENG/master.m3u8?hdnea=exp=1796789603~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e7af0b10df73fd17ecd8c547fc578d94f46c1069b1c8b4f863e69bbe0b67b17c"
+    },
+    {
+      "match_id": "1090558051_ENG",
+      "event_name": "UEFA Youth League 2026-27",
+      "match_name": "Bayern Munich vs SK Slavia Praha - 8 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796783176~acl=/*~id=16564366583126892982106963637019~hmac=a44075781478eef30223f16fe8bc33f6f4ca302a016902576af9fc64731bb07a",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796783176~acl=/*~id=16564366583126892982106963637019~hmac=a44075781478eef30223f16fe8bc33f6f4ca302a016902576af9fc64731bb07a",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796783176~acl=/*~id=16564366583126892982106963637019~hmac=a44075781478eef30223f16fe8bc33f6f4ca302a016902576af9fc64731bb07a"
     },
     {
       "match_id": "1090558294",
