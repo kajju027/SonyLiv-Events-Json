@@ -1,36 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "9/12/2026, 3:13:30 am",
+  "updatedAt": "9/12/2026, 3:22:15 am",
   "total_matches": 21,
   "live_matches": 11,
   "matches": [
-    {
-      "match_id": "1090558121_ENG",
-      "event_name": "UEFA Champions League 2026-27",
-      "match_name": "Napoli vs Club Brugge - 9 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795673357787264_UCL26_Napoli-vs-Club-Brugge_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19"
-    },
-    {
-      "match_id": "1090558117_ENG",
-      "event_name": "UEFA Champions League 2026-27",
-      "match_name": "Aston Villa vs PSG - 9 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619398975705_UCL26_Aston-Villa-vs-PSG_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094589/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094589/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2094589/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19"
-    },
     {
       "match_id": "1090558119_ENG",
       "event_name": "UEFA Champions League 2026-27",
@@ -40,22 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030369/1795621942432121_UCL26_Bayern_vsSlavia-Praha_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19"
-    },
-    {
-      "match_id": "1090558118_ENG",
-      "event_name": "UEFA Champions League 2026-27",
-      "match_name": "FC Barcelona vs Manchester City - 9 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120308/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120308/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120308/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277"
     },
     {
       "match_id": "1090558120_ENG",
@@ -66,22 +27,22 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795672896301264_UCL26_Man-United-vs-RB-Leipzig_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277"
     },
     {
-      "match_id": "1090558115_ENG",
+      "match_id": "1090558121_ENG",
       "event_name": "UEFA Champions League 2026-27",
-      "match_name": "Athens FC vs Galatasaray - 9 Dec 2026 [ENG]",
+      "match_name": "Napoli vs Club Brugge - 9 Dec 2026 [ENG]",
       "status": "Live",
       "category": "Football",
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795615604861705_UCL26_Athens-FC-vs-Galatasaray_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2018457/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2018457/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2018457/Footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19"
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795673357787264_UCL26_Napoli-vs-Club-Brugge_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277"
     },
     {
       "match_id": "1090558116_ENG",
@@ -92,9 +53,48 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619041141706_UCL26_Roma-vs-Sporting_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120305/footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120305/footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120305/footlive0812/ENG/master.m3u8?hdnea=exp=1796814805~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f458cfa0660aaf18ba477a4a4cd2e9230c370ebf632c0b7cc8977a626cd7f19"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120305/footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120305/footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120305/footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277"
+    },
+    {
+      "match_id": "1090558117_ENG",
+      "event_name": "UEFA Champions League 2026-27",
+      "match_name": "Aston Villa vs PSG - 9 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619398975705_UCL26_Aston-Villa-vs-PSG_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094589/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094589/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2094589/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277"
+    },
+    {
+      "match_id": "1090558115_ENG",
+      "event_name": "UEFA Champions League 2026-27",
+      "match_name": "Athens FC vs Galatasaray - 9 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795615604861705_UCL26_Athens-FC-vs-Galatasaray_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2018457/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2018457/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2018457/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277"
+    },
+    {
+      "match_id": "1090558118_ENG",
+      "event_name": "UEFA Champions League 2026-27",
+      "match_name": "FC Barcelona vs Manchester City - 9 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120308/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120308/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120308/Footlive0812/ENG/master.m3u8?hdnea=exp=1796816639~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=20c29b41c52508d6ce6edeec59ec3ca9eb3a9ffc5175f0da0acc69c4c6088277"
     },
     {
       "match_id": "1090558118_HIN",
