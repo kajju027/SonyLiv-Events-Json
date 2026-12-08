@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "8/12/2026, 11:20:50 pm",
+  "updatedAt": "8/12/2026, 11:25:59 pm",
   "total_matches": 15,
   "live_matches": 2,
   "matches": [
-    {
-      "match_id": "1090558089_ENG",
-      "event_name": "UEFA Champions League 2026-27",
-      "match_name": "Viking FK vs Feyenoord - 8 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795611690867706_UCL26_Viking-FK-vs-Feyenoord_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce"
-    },
     {
       "match_id": "1090558090_ENG",
       "event_name": "UEFA Champions League 2026-27",
@@ -27,9 +14,22 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795613461477706_UCL26_Villarreal-CF-vs-Sabah-FC_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796802229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0212942c76939f58fd7211328a30c8dd9504abc537df4509d335354b45cb50d7",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796802229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0212942c76939f58fd7211328a30c8dd9504abc537df4509d335354b45cb50d7",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796802229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0212942c76939f58fd7211328a30c8dd9504abc537df4509d335354b45cb50d7"
+    },
+    {
+      "match_id": "1090558089_ENG",
+      "event_name": "UEFA Champions League 2026-27",
+      "match_name": "Viking FK vs Feyenoord - 8 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795611690867706_UCL26_Viking-FK-vs-Feyenoord_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796802229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0212942c76939f58fd7211328a30c8dd9504abc537df4509d335354b45cb50d7",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796802229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0212942c76939f58fd7211328a30c8dd9504abc537df4509d335354b45cb50d7",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796802229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0212942c76939f58fd7211328a30c8dd9504abc537df4509d335354b45cb50d7"
     },
     {
       "match_id": "1090558294",
