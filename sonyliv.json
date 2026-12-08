@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "8/12/2026, 9:29:37 pm",
+  "updatedAt": "8/12/2026, 9:55:17 pm",
   "total_matches": 14,
   "live_matches": 1,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796794934~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=579fb13e1bf8223c3067e4ba05e79410e797a903f89b762c9450fec9a486711c",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796794934~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=579fb13e1bf8223c3067e4ba05e79410e797a903f89b762c9450fec9a486711c",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796794934~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=579fb13e1bf8223c3067e4ba05e79410e797a903f89b762c9450fec9a486711c"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796796712~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64c93ed1aec918b80635634d478a4b2e0b0168eae1b50bcf14c3d297e606deac",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796796712~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64c93ed1aec918b80635634d478a4b2e0b0168eae1b50bcf14c3d297e606deac",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796796712~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64c93ed1aec918b80635634d478a4b2e0b0168eae1b50bcf14c3d297e606deac"
     },
     {
       "match_id": "1090558294",
