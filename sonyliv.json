@@ -1,9 +1,9 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "8/12/2026, 10:31:13 pm",
-  "total_matches": 14,
-  "live_matches": 1,
+  "updatedAt": "8/12/2026, 10:51:44 pm",
+  "total_matches": 16,
+  "live_matches": 3,
   "matches": [
     {
       "match_id": "live_2120300_ENG",
@@ -17,6 +17,32 @@
       "dai_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796798632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5bd274bd499b0a6796dd919193f124c306102a72b7161cab8fbe578dfaace89f",
       "pub_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796798632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5bd274bd499b0a6796dd919193f124c306102a72b7161cab8fbe578dfaace89f",
       "video_url": "https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796798632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5bd274bd499b0a6796dd919193f124c306102a72b7161cab8fbe578dfaace89f"
+    },
+    {
+      "match_id": "1090558090_ENG",
+      "event_name": "UEFA Champions League 2026-27",
+      "match_name": "Villarreal CF vs Sabah FC - 8 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795613461477706_UCL26_Villarreal-CF-vs-Sabah-FC_live_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea"
+    },
+    {
+      "match_id": "1090558089_ENG",
+      "event_name": "UEFA Champions League 2026-27",
+      "match_name": "Viking FK vs Feyenoord - 8 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795611690867706_UCL26_Viking-FK-vs-Feyenoord_live_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea"
     },
     {
       "match_id": "1090558294",
@@ -40,19 +66,6 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
-    },
-    {
-      "match_id": "1090557648",
-      "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes",
-      "match_name": "",
-      "status": "Upcoming",
-      "category": "Fight Sports",
-      "digital_broadcast": "Sony Sports Ten 5",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030774/179671588034075_UFC_335_Oliveira_vs_Lopes_promo_DDT_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
@@ -118,6 +131,19 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030727/1796634865481476_UCL26_MD6_Liverpool_vs_Porto_promo_DDT_rev_landscape_thumb.jpg",
+      "dai_url": "",
+      "pub_url": "",
+      "video_url": ""
+    },
+    {
+      "match_id": "1090557648",
+      "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes",
+      "match_name": "",
+      "status": "Upcoming",
+      "category": "Fight Sports",
+      "digital_broadcast": "Sony Sports Ten 5",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030774/179671588034075_UFC_335_Oliveira_vs_Lopes_promo_DDT_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
