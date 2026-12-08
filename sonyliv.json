@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "9/12/2026, 3:03:15 am",
+  "updatedAt": "9/12/2026, 3:13:30 am",
   "total_matches": 21,
   "live_matches": 11,
   "matches": [
@@ -105,9 +105,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317"
     },
     {
       "match_id": "1090558118_TAM",
@@ -118,9 +118,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "TAMIL",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317"
     },
     {
       "match_id": "1090558118_TEL",
@@ -131,9 +131,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "TELUGU",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317"
     },
     {
       "match_id": "1090558118_KAN",
@@ -144,9 +144,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "KANNADA",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796808659~acl=/*~id=87740581854849972658295248773196~hmac=867e115e16a60c5a8d04f65c14d2fd27bbb86f7bea29f68d11bf2441d9a0a4b3"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796809266~acl=/*~id=82917968467227450008749418329528~hmac=c372961371c53d0a58237bf63b8c4088bddd229f27c32a7660f612a95fe5f317"
     },
     {
       "match_id": "1090558161",
