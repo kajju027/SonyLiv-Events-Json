@@ -1,22 +1,35 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "9/12/2026, 10:46:09 pm",
-  "total_matches": 1,
-  "live_matches": 1,
+  "updatedAt": "9/12/2026, 10:51:17 pm",
+  "total_matches": 2,
+  "live_matches": 2,
   "matches": [
     {
-      "match_id": "live_2037140_ENG",
-      "event_name": "UEFA Youth League 2026-27",
-      "match_name": "PSV Eindhoven vs Atletico de Madrid [ENG]",
+      "match_id": "live_2037141_ENG",
+      "event_name": "UEFA Champions League 2026-27",
+      "match_name": "Slovan Bratislava vs Shakhtar Donetsk [ENG]",
       "status": "Live",
       "category": "Football",
       "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796885032~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=96a8c892398616616dec0f55ef546c1d87f21146f38662b781ed6d266cd59f7a",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796885032~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=96a8c892398616616dec0f55ef546c1d87f21146f38662b781ed6d266cd59f7a",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796885032~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=96a8c892398616616dec0f55ef546c1d87f21146f38662b781ed6d266cd59f7a"
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795676140611264_UCL26_Slovan-Bratislava-vs-FC-Shakhtar-Donetsk_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2037141/Footlive0912/ENG/master.m3u8?hdnea=exp=1796886829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=05011272d7c35f12e1a710a944e3cb26d822f9a1f6837ee79a971714c6322cc8",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2037141/Footlive0912/ENG/master.m3u8?hdnea=exp=1796886829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=05011272d7c35f12e1a710a944e3cb26d822f9a1f6837ee79a971714c6322cc8",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2037141/Footlive0912/ENG/master.m3u8?hdnea=exp=1796886829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=05011272d7c35f12e1a710a944e3cb26d822f9a1f6837ee79a971714c6322cc8"
+    },
+    {
+      "match_id": "live_2043696_ENG",
+      "event_name": "UEFA Champions League 2026-27",
+      "match_name": "Real Betis vs Como [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Network",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795675408249264_UCL26_Real-Betis-vs-Como_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2043696/Footlive0912/ENG/master.m3u8?hdnea=exp=1796886829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=05011272d7c35f12e1a710a944e3cb26d822f9a1f6837ee79a971714c6322cc8",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2043696/Footlive0912/ENG/master.m3u8?hdnea=exp=1796886829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=05011272d7c35f12e1a710a944e3cb26d822f9a1f6837ee79a971714c6322cc8",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2043696/Footlive0912/ENG/master.m3u8?hdnea=exp=1796886829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=05011272d7c35f12e1a710a944e3cb26d822f9a1f6837ee79a971714c6322cc8"
     }
   ]
 }
