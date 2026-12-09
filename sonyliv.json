@@ -1,9 +1,9 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "9/12/2026, 6:33:08 pm",
-  "total_matches": 14,
-  "live_matches": 3,
+  "updatedAt": "9/12/2026, 6:43:23 pm",
+  "total_matches": 17,
+  "live_matches": 6,
   "matches": [
     {
       "match_id": "1090558146_ENG",
@@ -32,6 +32,45 @@
       "video_url": "https://sonydaime.akamaized.net/hls/live/2022317/Footlive0912/ENG/master.m3u8?hdnea=exp=1796870628~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0312c96a6bc2a997af6c66c7b1d005d15f8c33c0b509f4ae3f0059d24559365d"
     },
     {
+      "match_id": "1090558149_ENG",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a"
+    },
+    {
+      "match_id": "1090558149_HIN",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [HIN]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "HINDI",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a"
+    },
+    {
+      "match_id": "1090558149_BEN",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [BEN]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "BANGLA",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a"
+    },
+    {
       "match_id": "1090558146_HIN",
       "event_name": "MG Indian Super League 2026-27",
       "match_name": "Odisha FC vs FC Goa - 9 Dec 2026 [HIN]",
@@ -40,9 +79,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796864387~acl=/*~id=03876302439364793871017262950144~hmac=1928c7740506ce183fc9a2a3474cea6b991f9bd2534e8d903d835dba694b60ca",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796864387~acl=/*~id=03876302439364793871017262950144~hmac=1928c7740506ce183fc9a2a3474cea6b991f9bd2534e8d903d835dba694b60ca",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796864387~acl=/*~id=03876302439364793871017262950144~hmac=1928c7740506ce183fc9a2a3474cea6b991f9bd2534e8d903d835dba694b60ca"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a"
     },
     {
       "match_id": "1090558501",
@@ -53,19 +92,6 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030748/1796651470537502_champions_league_10dec_landscape_thumbnail.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
-    },
-    {
-      "match_id": "1090558161",
-      "event_name": "Upcoming - MG Indian Super League 2026-27",
-      "match_name": "",
-      "status": "Upcoming",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030795/1796737693855170_ISL26_Mohun-Bagan_vs_Benguluru_promo_Tonight_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
@@ -170,6 +196,19 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030444/1796118128291114_matchday_6_landscape_thumbnail.jpg",
+      "dai_url": "",
+      "pub_url": "",
+      "video_url": ""
+    },
+    {
+      "match_id": "1090558161",
+      "event_name": "Upcoming - MG Indian Super League 2026-27",
+      "match_name": "",
+      "status": "Upcoming",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "HINDI",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030795/1796737693855170_ISL26_Mohun-Bagan_vs_Benguluru_promo_Tonight_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
