@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "9/12/2026, 5:42:00 pm",
+  "updatedAt": "9/12/2026, 5:52:36 pm",
   "total_matches": 13,
   "live_matches": 2,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive0912/ENG/master.m3u8?hdnea=exp=1796867028~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=aa2459930f7e642406fa06ecc72545dc94d800f59f624649ab549db519e4de50",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive0912/ENG/master.m3u8?hdnea=exp=1796867028~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=aa2459930f7e642406fa06ecc72545dc94d800f59f624649ab549db519e4de50",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive0912/ENG/master.m3u8?hdnea=exp=1796867028~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=aa2459930f7e642406fa06ecc72545dc94d800f59f624649ab549db519e4de50"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive0912/ENG/master.m3u8?hdnea=exp=1796868829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c857a6244ca3e6e1f4895374cf1c2f665aa7efd8a72a24b350518a297763319a",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive0912/ENG/master.m3u8?hdnea=exp=1796868829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c857a6244ca3e6e1f4895374cf1c2f665aa7efd8a72a24b350518a297763319a",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive0912/ENG/master.m3u8?hdnea=exp=1796868829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c857a6244ca3e6e1f4895374cf1c2f665aa7efd8a72a24b350518a297763319a"
     },
     {
       "match_id": "1090558146_HIN",
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796861351~acl=/*~id=53414325074047048490666399546116~hmac=35504ad188289a36104e9d486d3ea9cb8eaf4f0474ac99f93d3c7df533c7faab",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796861351~acl=/*~id=53414325074047048490666399546116~hmac=35504ad188289a36104e9d486d3ea9cb8eaf4f0474ac99f93d3c7df533c7faab",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796861351~acl=/*~id=53414325074047048490666399546116~hmac=35504ad188289a36104e9d486d3ea9cb8eaf4f0474ac99f93d3c7df533c7faab"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796861960~acl=/*~id=50352988088780837594190486392070~hmac=00ae4f6e742d29b54860dbdb8cc71d769e9835ef9cd1255e5f2fbad49a8a80ca",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796861960~acl=/*~id=50352988088780837594190486392070~hmac=00ae4f6e742d29b54860dbdb8cc71d769e9835ef9cd1255e5f2fbad49a8a80ca",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796861960~acl=/*~id=50352988088780837594190486392070~hmac=00ae4f6e742d29b54860dbdb8cc71d769e9835ef9cd1255e5f2fbad49a8a80ca"
     },
     {
       "match_id": "1090558501",
