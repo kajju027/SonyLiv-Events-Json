@@ -1,17 +1,17 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "9/12/2026, 10:25:08 pm",
+  "updatedAt": "9/12/2026, 10:35:50 pm",
   "total_matches": 12,
   "live_matches": 1,
   "matches": [
     {
-      "match_id": "1090558167_ENG",
+      "match_id": "live_2037140_ENG",
       "event_name": "UEFA Youth League 2026-27",
-      "match_name": "PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 [ENG]",
+      "match_name": "PSV Eindhoven vs Atletico de Madrid [ENG]",
       "status": "Live",
       "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg",
       "dai_url": "https://sonydaime.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796885032~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=96a8c892398616616dec0f55ef546c1d87f21146f38662b781ed6d266cd59f7a",
