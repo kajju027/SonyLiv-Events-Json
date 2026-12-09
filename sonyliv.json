@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "9/12/2026, 9:13:18 pm",
+  "updatedAt": "9/12/2026, 9:27:17 pm",
   "total_matches": 15,
   "live_matches": 4,
   "matches": [
-    {
-      "match_id": "1090558149_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2022320/Footlive0912/ENG/master.m3u8?hdnea=exp=1796879549~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ece27a6b768af00ba618b73f880a25a9491e31ca474e32369bc0c676e133a096",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2022320/Footlive0912/ENG/master.m3u8?hdnea=exp=1796879549~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ece27a6b768af00ba618b73f880a25a9491e31ca474e32369bc0c676e133a096",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2022320/Footlive0912/ENG/master.m3u8?hdnea=exp=1796879549~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ece27a6b768af00ba618b73f880a25a9491e31ca474e32369bc0c676e133a096"
-    },
     {
       "match_id": "1090558167_ENG",
       "event_name": "UEFA Youth League 2026-27",
@@ -27,9 +14,22 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796879549~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ece27a6b768af00ba618b73f880a25a9491e31ca474e32369bc0c676e133a096",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796879549~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ece27a6b768af00ba618b73f880a25a9491e31ca474e32369bc0c676e133a096",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796879549~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ece27a6b768af00ba618b73f880a25a9491e31ca474e32369bc0c676e133a096"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796881433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=133ac06c4dda128937dd550a91571c1e82db8d57e4326e4e8cc4530726f4e891",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796881433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=133ac06c4dda128937dd550a91571c1e82db8d57e4326e4e8cc4530726f4e891",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796881433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=133ac06c4dda128937dd550a91571c1e82db8d57e4326e4e8cc4530726f4e891"
+    },
+    {
+      "match_id": "1090558149_ENG",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2022320/Footlive0912/ENG/master.m3u8?hdnea=exp=1796881433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=133ac06c4dda128937dd550a91571c1e82db8d57e4326e4e8cc4530726f4e891",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2022320/Footlive0912/ENG/master.m3u8?hdnea=exp=1796881433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=133ac06c4dda128937dd550a91571c1e82db8d57e4326e4e8cc4530726f4e891",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2022320/Footlive0912/ENG/master.m3u8?hdnea=exp=1796881433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=133ac06c4dda128937dd550a91571c1e82db8d57e4326e4e8cc4530726f4e891"
     },
     {
       "match_id": "1090558149_HIN",
