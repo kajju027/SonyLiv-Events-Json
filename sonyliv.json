@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "9/12/2026, 11:58:11 pm",
+  "updatedAt": "10/12/2026, 12:23:50 am",
   "total_matches": 13,
   "live_matches": 2,
   "matches": [
-    {
-      "match_id": "1090558218_ENG",
-      "event_name": "UEFA Champions League 2026-27",
-      "match_name": "Real Betis vs Como - 9 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795675408249264_UCL26_Real-Betis-vs-Como_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2043696/Footlive0912/ENG/master.m3u8?hdnea=exp=1796890431~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=92fd4bbeb222719db7b3e3dd4eeadafbbe9433b18725e4b5bde36cf73d5c1df8",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2043696/Footlive0912/ENG/master.m3u8?hdnea=exp=1796890431~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=92fd4bbeb222719db7b3e3dd4eeadafbbe9433b18725e4b5bde36cf73d5c1df8",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2043696/Footlive0912/ENG/master.m3u8?hdnea=exp=1796890431~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=92fd4bbeb222719db7b3e3dd4eeadafbbe9433b18725e4b5bde36cf73d5c1df8"
-    },
     {
       "match_id": "1090558219_ENG",
       "event_name": "UEFA Champions League 2026-27",
@@ -27,9 +14,22 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795676140611264_UCL26_Slovan-Bratislava-vs-FC-Shakhtar-Donetsk_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2037141/Footlive0912/ENG/master.m3u8?hdnea=exp=1796890431~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=92fd4bbeb222719db7b3e3dd4eeadafbbe9433b18725e4b5bde36cf73d5c1df8",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2037141/Footlive0912/ENG/master.m3u8?hdnea=exp=1796890431~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=92fd4bbeb222719db7b3e3dd4eeadafbbe9433b18725e4b5bde36cf73d5c1df8",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2037141/Footlive0912/ENG/master.m3u8?hdnea=exp=1796890431~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=92fd4bbeb222719db7b3e3dd4eeadafbbe9433b18725e4b5bde36cf73d5c1df8"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2037141/Footlive0912/ENG/master.m3u8?hdnea=exp=1796892232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c4efa51d75e596bf6f30cecbeb7c1d6868eee1814da51244f325e935693b885",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2037141/Footlive0912/ENG/master.m3u8?hdnea=exp=1796892232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c4efa51d75e596bf6f30cecbeb7c1d6868eee1814da51244f325e935693b885",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2037141/Footlive0912/ENG/master.m3u8?hdnea=exp=1796892232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c4efa51d75e596bf6f30cecbeb7c1d6868eee1814da51244f325e935693b885"
+    },
+    {
+      "match_id": "1090558218_ENG",
+      "event_name": "UEFA Champions League 2026-27",
+      "match_name": "Real Betis vs Como - 9 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795675408249264_UCL26_Real-Betis-vs-Como_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2043696/Footlive0912/ENG/master.m3u8?hdnea=exp=1796892232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c4efa51d75e596bf6f30cecbeb7c1d6868eee1814da51244f325e935693b885",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2043696/Footlive0912/ENG/master.m3u8?hdnea=exp=1796892232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c4efa51d75e596bf6f30cecbeb7c1d6868eee1814da51244f325e935693b885",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2043696/Footlive0912/ENG/master.m3u8?hdnea=exp=1796892232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c4efa51d75e596bf6f30cecbeb7c1d6868eee1814da51244f325e935693b885"
     },
     {
       "match_id": "1090558501",
