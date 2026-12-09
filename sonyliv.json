@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "9/12/2026, 8:05:38 pm",
+  "updatedAt": "9/12/2026, 8:13:32 pm",
   "total_matches": 16,
   "live_matches": 5,
   "matches": [
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796869861~acl=/*~id=85631374528260681205825087498073~hmac=672c78c47bfeb17ab4f01f0ed65f95713e2abce98051cc60d4bd11fc0d7a5a5c",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796869861~acl=/*~id=85631374528260681205825087498073~hmac=672c78c47bfeb17ab4f01f0ed65f95713e2abce98051cc60d4bd11fc0d7a5a5c",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796869861~acl=/*~id=85631374528260681205825087498073~hmac=672c78c47bfeb17ab4f01f0ed65f95713e2abce98051cc60d4bd11fc0d7a5a5c"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796870467~acl=/*~id=78441577261942961005962696812197~hmac=717a18c6be43842c794203ecc895c86e07831232f567091fd1c42be22038b503",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796870467~acl=/*~id=78441577261942961005962696812197~hmac=717a18c6be43842c794203ecc895c86e07831232f567091fd1c42be22038b503",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796870467~acl=/*~id=78441577261942961005962696812197~hmac=717a18c6be43842c794203ecc895c86e07831232f567091fd1c42be22038b503"
     },
     {
       "match_id": "1090558149_BEN",
@@ -53,9 +53,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "BANGLA",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796869861~acl=/*~id=85631374528260681205825087498073~hmac=672c78c47bfeb17ab4f01f0ed65f95713e2abce98051cc60d4bd11fc0d7a5a5c",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796869861~acl=/*~id=85631374528260681205825087498073~hmac=672c78c47bfeb17ab4f01f0ed65f95713e2abce98051cc60d4bd11fc0d7a5a5c",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796869861~acl=/*~id=85631374528260681205825087498073~hmac=672c78c47bfeb17ab4f01f0ed65f95713e2abce98051cc60d4bd11fc0d7a5a5c"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796870467~acl=/*~id=78441577261942961005962696812197~hmac=717a18c6be43842c794203ecc895c86e07831232f567091fd1c42be22038b503",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796870467~acl=/*~id=78441577261942961005962696812197~hmac=717a18c6be43842c794203ecc895c86e07831232f567091fd1c42be22038b503",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796870467~acl=/*~id=78441577261942961005962696812197~hmac=717a18c6be43842c794203ecc895c86e07831232f567091fd1c42be22038b503"
     },
     {
       "match_id": "1090558167_ENG",
@@ -66,9 +66,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796869861~acl=/*~id=85631374528260681205825087498073~hmac=672c78c47bfeb17ab4f01f0ed65f95713e2abce98051cc60d4bd11fc0d7a5a5c",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796869861~acl=/*~id=85631374528260681205825087498073~hmac=672c78c47bfeb17ab4f01f0ed65f95713e2abce98051cc60d4bd11fc0d7a5a5c",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796869861~acl=/*~id=85631374528260681205825087498073~hmac=672c78c47bfeb17ab4f01f0ed65f95713e2abce98051cc60d4bd11fc0d7a5a5c"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796870467~acl=/*~id=78441577261942961005962696812197~hmac=717a18c6be43842c794203ecc895c86e07831232f567091fd1c42be22038b503",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796870467~acl=/*~id=78441577261942961005962696812197~hmac=717a18c6be43842c794203ecc895c86e07831232f567091fd1c42be22038b503",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796870467~acl=/*~id=78441577261942961005962696812197~hmac=717a18c6be43842c794203ecc895c86e07831232f567091fd1c42be22038b503"
     },
     {
       "match_id": "1090558501",
