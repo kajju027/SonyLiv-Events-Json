@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "10/12/2026, 7:47:36 pm",
+  "updatedAt": "10/12/2026, 7:52:46 pm",
   "total_matches": 11,
   "live_matches": 3,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796960631~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0a78be0e19a425a09b790087fa2226d118d08380b6f54d9cc2954f1220fc906a",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796960631~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0a78be0e19a425a09b790087fa2226d118d08380b6f54d9cc2954f1220fc906a",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796960631~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0a78be0e19a425a09b790087fa2226d118d08380b6f54d9cc2954f1220fc906a"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796962357~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=fb656573fd980ee3143bb1844834126d0abbe045d9324cc80852c07fc895275c",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796962357~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=fb656573fd980ee3143bb1844834126d0abbe045d9324cc80852c07fc895275c",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796962357~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=fb656573fd980ee3143bb1844834126d0abbe045d9324cc80852c07fc895275c"
     },
     {
       "match_id": "1090558429_HIN",
