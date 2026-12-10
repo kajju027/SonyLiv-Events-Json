@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "11/12/2026, 3:21:31 am",
+  "updatedAt": "11/12/2026, 3:46:49 am",
   "total_matches": 22,
   "live_matches": 15,
   "matches": [
@@ -123,12 +123,12 @@
       "video_url": "https://sonydaime.akamaized.net/hls/live/2118670/Footlive1012/ENG/master.m3u8?hdnea=exp=1796989434~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d32c6396fa4e80c7177ed1bdec58dbf4c139b446ee1fd681041c2260ffafee1e"
     },
     {
-      "match_id": "1090558787_ENG",
+      "match_id": "live_2037143_ENG",
       "event_name": "UEFA Europa League 2026-27",
-      "match_name": "AC Milan vs Sunderland AFC - 11 Dec 2026 [ENG]",
+      "match_name": "AC Milan vs Sunderland AFC [ENG]",
       "status": "Live",
       "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 5",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796215031932822_UEL_MD6_AC-Milan-vs-Sunderland_live_landscape_thumb.jpg",
       "dai_url": "https://sonydaime.akamaized.net/hls/live/2037143/Footlive1012/ENG/master.m3u8?hdnea=exp=1796989434~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d32c6396fa4e80c7177ed1bdec58dbf4c139b446ee1fd681041c2260ffafee1e",
