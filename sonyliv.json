@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "10/12/2026, 1:52:05 pm",
+  "updatedAt": "10/12/2026, 2:22:52 pm",
   "total_matches": 8,
   "live_matches": 1,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "LIV",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029288326818_DP-World_27_AfrAsia-Bank-Mauritius-Open_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796940831~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e4ab0d57fce8090d7f18954928e3f6524c5da690d863df25130c85d04e28eb87",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796940831~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e4ab0d57fce8090d7f18954928e3f6524c5da690d863df25130c85d04e28eb87",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796940831~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e4ab0d57fce8090d7f18954928e3f6524c5da690d863df25130c85d04e28eb87"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796942631~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a0dc61df3b5404bb83329dad2f7abdf7b45d276863e8a35e2bca91897d426ea",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796942631~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a0dc61df3b5404bb83329dad2f7abdf7b45d276863e8a35e2bca91897d426ea",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796942631~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a0dc61df3b5404bb83329dad2f7abdf7b45d276863e8a35e2bca91897d426ea"
     },
     {
       "match_id": "1090558678",
