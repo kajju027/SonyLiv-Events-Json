@@ -1,9 +1,9 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "10/12/2026, 9:49:50 pm",
-  "total_matches": 10,
-  "live_matches": 2,
+  "updatedAt": "10/12/2026, 9:55:02 pm",
+  "total_matches": 9,
+  "live_matches": 1,
   "matches": [
     {
       "match_id": "1090558449_ENG",
@@ -14,22 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179556368000042_UECL26_MD5_FC_Kairat_Almaty_vs_Universitatea_Craiova_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive1012/ENG/master.m3u8?hdnea=exp=1796967793~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bd59ad79ec2ccc16c2f9a5ab38db63efa1a649b47dc78abf2c11b7f995018da5",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive1012/ENG/master.m3u8?hdnea=exp=1796967793~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bd59ad79ec2ccc16c2f9a5ab38db63efa1a649b47dc78abf2c11b7f995018da5",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive1012/ENG/master.m3u8?hdnea=exp=1796967793~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bd59ad79ec2ccc16c2f9a5ab38db63efa1a649b47dc78abf2c11b7f995018da5"
-    },
-    {
-      "match_id": "live_2094587_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Chennaiyin FC vs Churchill Brothers FC [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Network",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796967793~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bd59ad79ec2ccc16c2f9a5ab38db63efa1a649b47dc78abf2c11b7f995018da5",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796967793~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bd59ad79ec2ccc16c2f9a5ab38db63efa1a649b47dc78abf2c11b7f995018da5",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796967793~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bd59ad79ec2ccc16c2f9a5ab38db63efa1a649b47dc78abf2c11b7f995018da5"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive1012/ENG/master.m3u8?hdnea=exp=1796969629~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=85f0cdc5ff6d5fe9dec2d2d7219328ccab2902d292546fc17242fe5567a6049d",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive1012/ENG/master.m3u8?hdnea=exp=1796969629~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=85f0cdc5ff6d5fe9dec2d2d7219328ccab2902d292546fc17242fe5567a6049d",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2018458/Footlive1012/ENG/master.m3u8?hdnea=exp=1796969629~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=85f0cdc5ff6d5fe9dec2d2d7219328ccab2902d292546fc17242fe5567a6049d"
     },
     {
       "match_id": "1090558678",
