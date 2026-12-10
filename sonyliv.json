@@ -1,9 +1,9 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "10/12/2026, 8:22:17 pm",
-  "total_matches": 11,
-  "live_matches": 3,
+  "updatedAt": "10/12/2026, 8:27:26 pm",
+  "total_matches": 12,
+  "live_matches": 4,
   "matches": [
     {
       "match_id": "1090558429_ENG",
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796957216~acl=/*~id=43793514662658001244249909454198~hmac=2191bbe711dd128f20074f99a8e36d57c445c8be781cb598c135a464891b88c0",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796957216~acl=/*~id=43793514662658001244249909454198~hmac=2191bbe711dd128f20074f99a8e36d57c445c8be781cb598c135a464891b88c0",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796957216~acl=/*~id=43793514662658001244249909454198~hmac=2191bbe711dd128f20074f99a8e36d57c445c8be781cb598c135a464891b88c0"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5"
     },
     {
       "match_id": "1090558429_TAM",
@@ -40,9 +40,22 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "TAMIL",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796957216~acl=/*~id=43793514662658001244249909454198~hmac=2191bbe711dd128f20074f99a8e36d57c445c8be781cb598c135a464891b88c0",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796957216~acl=/*~id=43793514662658001244249909454198~hmac=2191bbe711dd128f20074f99a8e36d57c445c8be781cb598c135a464891b88c0",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796957216~acl=/*~id=43793514662658001244249909454198~hmac=2191bbe711dd128f20074f99a8e36d57c445c8be781cb598c135a464891b88c0"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5"
+    },
+    {
+      "match_id": "1090558449_ENG",
+      "event_name": "UEFA Conference League 2026-27",
+      "match_name": "FC Kairat Almaty vs Universitatea Craiova - MD 5 - 10 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179556368000042_UECL26_MD5_FC_Kairat_Almaty_vs_Universitatea_Craiova_live_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5"
     },
     {
       "match_id": "1090558678",
