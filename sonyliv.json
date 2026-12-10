@@ -1,10 +1,23 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "10/12/2026, 12:22:45 pm",
-  "total_matches": 7,
-  "live_matches": 0,
+  "updatedAt": "10/12/2026, 1:34:20 pm",
+  "total_matches": 8,
+  "live_matches": 1,
   "matches": [
+    {
+      "match_id": "1090558418_ENG",
+      "event_name": "DP World Tour",
+      "match_name": "AfrAsia Bank Mauritius Open - Day 1 - 10 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Golf",
+      "digital_broadcast": "LIV",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029288326818_DP-World_27_AfrAsia-Bank-Mauritius-Open_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796932944~acl=/*~id=24812517003403563440662977863317~hmac=a80686da2c39f06b5d6fc29c750ed2cff0221ea31b393be60d04ddc9b7a7f959",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796932944~acl=/*~id=24812517003403563440662977863317~hmac=a80686da2c39f06b5d6fc29c750ed2cff0221ea31b393be60d04ddc9b7a7f959",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796932944~acl=/*~id=24812517003403563440662977863317~hmac=a80686da2c39f06b5d6fc29c750ed2cff0221ea31b393be60d04ddc9b7a7f959"
+    },
     {
       "match_id": "1090558678",
       "event_name": "Upcoming - India vs Indonesia - DP World Women's U19 Asia Cup 2026",
