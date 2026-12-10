@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "10/12/2026, 7:27:04 pm",
+  "updatedAt": "10/12/2026, 7:37:20 pm",
   "total_matches": 11,
   "live_matches": 3,
   "matches": [
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796954181~acl=/*~id=39073543110005171755154961056963~hmac=bbd7898e3f62824133fa891d0a41a21db14be8a41f223ccc27f7ef1022db4083",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796954181~acl=/*~id=39073543110005171755154961056963~hmac=bbd7898e3f62824133fa891d0a41a21db14be8a41f223ccc27f7ef1022db4083",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796954181~acl=/*~id=39073543110005171755154961056963~hmac=bbd7898e3f62824133fa891d0a41a21db14be8a41f223ccc27f7ef1022db4083"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796954787~acl=/*~id=95799076459570053621104076263611~hmac=7e500fa2dc3c600a664c99dc172b6acfcee069fcb33b5abcdfccca204b95cf4f",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796954787~acl=/*~id=95799076459570053621104076263611~hmac=7e500fa2dc3c600a664c99dc172b6acfcee069fcb33b5abcdfccca204b95cf4f",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796954787~acl=/*~id=95799076459570053621104076263611~hmac=7e500fa2dc3c600a664c99dc172b6acfcee069fcb33b5abcdfccca204b95cf4f"
     },
     {
       "match_id": "1090558429_TAM",
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "TAMIL",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796954181~acl=/*~id=39073543110005171755154961056963~hmac=bbd7898e3f62824133fa891d0a41a21db14be8a41f223ccc27f7ef1022db4083",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796954181~acl=/*~id=39073543110005171755154961056963~hmac=bbd7898e3f62824133fa891d0a41a21db14be8a41f223ccc27f7ef1022db4083",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796954181~acl=/*~id=39073543110005171755154961056963~hmac=bbd7898e3f62824133fa891d0a41a21db14be8a41f223ccc27f7ef1022db4083"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796954787~acl=/*~id=95799076459570053621104076263611~hmac=7e500fa2dc3c600a664c99dc172b6acfcee069fcb33b5abcdfccca204b95cf4f",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796954787~acl=/*~id=95799076459570053621104076263611~hmac=7e500fa2dc3c600a664c99dc172b6acfcee069fcb33b5abcdfccca204b95cf4f",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796954787~acl=/*~id=95799076459570053621104076263611~hmac=7e500fa2dc3c600a664c99dc172b6acfcee069fcb33b5abcdfccca204b95cf4f"
     },
     {
       "match_id": "1090558678",
