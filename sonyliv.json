@@ -1,22 +1,22 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "10/12/2026, 6:49:43 pm",
+  "updatedAt": "10/12/2026, 6:51:08 pm",
   "total_matches": 15,
   "live_matches": 7,
   "matches": [
     {
-      "match_id": "1090558422_ENG",
+      "match_id": "1090558429_ENG",
       "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Kerala Blasters FC vs Sporting Club Delhi - 10 Dec 2026 [ENG]",
+      "match_name": "Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [ENG]",
       "status": "Live",
       "category": "Football",
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024246789426_ISL26_Kerala_Blasters_vs_Sporting_Club_Delhi_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120305/Footlive1012/ENG/master.m3u8?hdnea=exp=1796957033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6b0f1870bc3ea954029236a8c1bfbe5d594ecbdb1ff2e80e92a6fe5d482d1a61",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120305/Footlive1012/ENG/master.m3u8?hdnea=exp=1796957033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6b0f1870bc3ea954029236a8c1bfbe5d594ecbdb1ff2e80e92a6fe5d482d1a61",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120305/Footlive1012/ENG/master.m3u8?hdnea=exp=1796957033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6b0f1870bc3ea954029236a8c1bfbe5d594ecbdb1ff2e80e92a6fe5d482d1a61"
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c"
     },
     {
       "match_id": "1090558418_ENG",
@@ -27,9 +27,22 @@
       "digital_broadcast": "LIV",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029288326818_DP-World_27_AfrAsia-Bank-Mauritius-Open_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796957033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6b0f1870bc3ea954029236a8c1bfbe5d594ecbdb1ff2e80e92a6fe5d482d1a61",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796957033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6b0f1870bc3ea954029236a8c1bfbe5d594ecbdb1ff2e80e92a6fe5d482d1a61",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796957033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6b0f1870bc3ea954029236a8c1bfbe5d594ecbdb1ff2e80e92a6fe5d482d1a61"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c"
+    },
+    {
+      "match_id": "1090558422_ENG",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Kerala Blasters FC vs Sporting Club Delhi - 10 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024246789426_ISL26_Kerala_Blasters_vs_Sporting_Club_Delhi_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120305/Footlive1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120305/Footlive1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120305/Footlive1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c"
     },
     {
       "match_id": "1090558422_HIN",
@@ -56,19 +69,6 @@
       "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627",
       "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627",
       "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627"
-    },
-    {
-      "match_id": "1090558429_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627"
     },
     {
       "match_id": "1090558429_HIN",
