@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "10/12/2026, 11:57:08 am",
-  "total_matches": 8,
-  "live_matches": 1,
+  "updatedAt": "10/12/2026, 12:22:45 pm",
+  "total_matches": 7,
+  "live_matches": 0,
   "matches": [
-    {
-      "match_id": "1090558728_ENG",
-      "event_name": "Bangladesh Women's Tour of New Zealand 2026",
-      "match_name": "1st T20I - 10 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796796222472479_NZ-W_vs_BAN-W_1st-T20I_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120308/criclive1012/ENG/master.m3u8?hdnea=exp=1796933610~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f4e297f6da05bda48119486d8416c477eb96e9bfddc94de7f9c5b2e93fe0dc2d",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120308/criclive1012/ENG/master.m3u8?hdnea=exp=1796933610~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f4e297f6da05bda48119486d8416c477eb96e9bfddc94de7f9c5b2e93fe0dc2d",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120308/criclive1012/ENG/master.m3u8?hdnea=exp=1796933610~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f4e297f6da05bda48119486d8416c477eb96e9bfddc94de7f9c5b2e93fe0dc2d"
-    },
     {
       "match_id": "1090558678",
       "event_name": "Upcoming - India vs Indonesia - DP World Women's U19 Asia Cup 2026",
