@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "10/12/2026, 11:23:33 am",
+  "updatedAt": "10/12/2026, 11:57:08 am",
   "total_matches": 8,
   "live_matches": 1,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796796222472479_NZ-W_vs_BAN-W_1st-T20I_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120308/criclive1012/ENG/master.m3u8?hdnea=exp=1796931818~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8f1010d4e89c5909607677a4ffe12ad1b796eb1db570d6f59ea229713566602e",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120308/criclive1012/ENG/master.m3u8?hdnea=exp=1796931818~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8f1010d4e89c5909607677a4ffe12ad1b796eb1db570d6f59ea229713566602e",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120308/criclive1012/ENG/master.m3u8?hdnea=exp=1796931818~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8f1010d4e89c5909607677a4ffe12ad1b796eb1db570d6f59ea229713566602e"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120308/criclive1012/ENG/master.m3u8?hdnea=exp=1796933610~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f4e297f6da05bda48119486d8416c477eb96e9bfddc94de7f9c5b2e93fe0dc2d",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120308/criclive1012/ENG/master.m3u8?hdnea=exp=1796933610~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f4e297f6da05bda48119486d8416c477eb96e9bfddc94de7f9c5b2e93fe0dc2d",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120308/criclive1012/ENG/master.m3u8?hdnea=exp=1796933610~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f4e297f6da05bda48119486d8416c477eb96e9bfddc94de7f9c5b2e93fe0dc2d"
     },
     {
       "match_id": "1090558678",
