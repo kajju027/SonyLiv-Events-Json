@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "11/12/2026, 1:22:48 am",
+  "updatedAt": "11/12/2026, 1:33:04 am",
   "total_matches": 17,
   "live_matches": 10,
   "matches": [
@@ -123,12 +123,12 @@
       "video_url": "https://sonydaime.akamaized.net/hls/live/2118670/Footlive1012/ENG/master.m3u8?hdnea=exp=1796982230~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=060e95f0de27e9cf7d0b34ab8d170f30940275a738c3ba094276a2bd4166dde0"
     },
     {
-      "match_id": "1090558672_ENG",
+      "match_id": "live_2120304_ENG",
       "event_name": "UEFA Europa League 2026-27",
-      "match_name": "Jagiellonia Białystok vs Crystal Palace FC - 10 Dec 2026 [ENG]",
+      "match_name": "Jagiellonia Białystok vs Crystal Palace FC [ENG]",
       "status": "Live",
       "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 5",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030544/1796192399581461_UEL_MD6_Jagiellonia-Bialystok-vs-Crystal-Palace-FC_live_landscape_thumb.jpg",
       "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Footlive1012/ENG/master.m3u8?hdnea=exp=1796982230~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=060e95f0de27e9cf7d0b34ab8d170f30940275a738c3ba094276a2bd4166dde0",
