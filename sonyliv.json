@@ -1,9 +1,9 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "11/12/2026, 1:59:45 pm",
-  "total_matches": 10,
-  "live_matches": 4,
+  "updatedAt": "11/12/2026, 2:10:03 pm",
+  "total_matches": 9,
+  "live_matches": 3,
   "matches": [
     {
       "match_id": "1090559025_ENG",
@@ -43,19 +43,6 @@
       "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797027232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4a4605e272551880bec919a4fa0d3e4179bf5a6047836e1bbc4df94c362644b4",
       "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797027232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4a4605e272551880bec919a4fa0d3e4179bf5a6047836e1bbc4df94c362644b4",
       "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797027232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4a4605e272551880bec919a4fa0d3e4179bf5a6047836e1bbc4df94c362644b4"
-    },
-    {
-      "match_id": "1090559023_ENG",
-      "event_name": "DP World Women's U19 Asia Cup 2026",
-      "match_name": "Pakistan vs Thailand - 11 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030955/1796970598916337_AWCU19_11Dec_Pakistan_vs_Thailand_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797020849~acl=/*~id=54176074183821145692972821467334~hmac=8e1d07d14e461f28c470cc6aa3ea49a36c4a29b6af31e06e729ab8925bf1a5d8",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797020849~acl=/*~id=54176074183821145692972821467334~hmac=8e1d07d14e461f28c470cc6aa3ea49a36c4a29b6af31e06e729ab8925bf1a5d8",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797020849~acl=/*~id=54176074183821145692972821467334~hmac=8e1d07d14e461f28c470cc6aa3ea49a36c4a29b6af31e06e729ab8925bf1a5d8"
     },
     {
       "match_id": "1090557648",
