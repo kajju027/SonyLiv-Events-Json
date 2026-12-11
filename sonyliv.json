@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "11/12/2026, 4:54:12 pm",
+  "updatedAt": "11/12/2026, 5:10:04 pm",
   "total_matches": 7,
   "live_matches": 1,
   "matches": [
@@ -19,19 +19,6 @@
       "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Golf_Afr1112/ENG/master.m3u8?hdnea=exp=1797038028~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=849bd263d50a193b2de07eba23c5b0759b31bb88969fbb0e24816fbfd8f58a06"
     },
     {
-      "match_id": "1090557648",
-      "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes",
-      "match_name": "",
-      "status": "Upcoming",
-      "category": "Fight Sports",
-      "digital_broadcast": "Sony Sports Ten 5",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030774/179671588034075_UFC_335_Oliveira_vs_Lopes_promo_DDT_landscape_thumb.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
-    },
-    {
       "match_id": "1090558968",
       "event_name": "Upcoming - India vs Pakistan - DP World Women's U19 Asia Cup 2026",
       "match_name": "",
@@ -40,6 +27,19 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030957/179697247438716_AWCU19_India_vs_Pakistan_Promo_landscape_thumb_dated.jpg",
+      "dai_url": "",
+      "pub_url": "",
+      "video_url": ""
+    },
+    {
+      "match_id": "1090557648",
+      "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes",
+      "match_name": "",
+      "status": "Upcoming",
+      "category": "Fight Sports",
+      "digital_broadcast": "Sony Sports Ten 5",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030774/179671588034075_UFC_335_Oliveira_vs_Lopes_promo_DDT_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
