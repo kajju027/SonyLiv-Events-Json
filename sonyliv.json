@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "11/12/2026, 10:51:31 am",
+  "updatedAt": "11/12/2026, 11:25:24 am",
   "total_matches": 8,
   "live_matches": 1,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030902/1796904367984901_AWCU19_11Dec_Pakistan_vs_Thailand_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797016430~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f50ca8add139986e861c17ee70530432eafaba15a9d444984e21e843ab1a5914",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797016430~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f50ca8add139986e861c17ee70530432eafaba15a9d444984e21e843ab1a5914",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797016430~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f50ca8add139986e861c17ee70530432eafaba15a9d444984e21e843ab1a5914"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797018230~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e809a3cc5676ab1025f04602cd827e0f6dee57712eece2298bdfc1a8ed45d6cb",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797018230~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e809a3cc5676ab1025f04602cd827e0f6dee57712eece2298bdfc1a8ed45d6cb",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797018230~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e809a3cc5676ab1025f04602cd827e0f6dee57712eece2298bdfc1a8ed45d6cb"
     },
     {
       "match_id": "1090558678",
