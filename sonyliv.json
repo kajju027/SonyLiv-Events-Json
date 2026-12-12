@@ -1,17 +1,17 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "12/12/2026, 9:22:29 am",
+  "updatedAt": "12/12/2026, 9:32:43 am",
   "total_matches": 7,
   "live_matches": 1,
   "matches": [
     {
-      "match_id": "1090559047_ENG",
+      "match_id": "live_2120301_ENG",
       "event_name": "Bangladesh Women's Tour of New Zealand 2026",
-      "match_name": "2nd T20I - 12 Dec 2026 [ENG]",
+      "match_name": "2nd T20I [ENG]",
       "status": "Live",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
+      "category": "Sports",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797074812479_NZ-W_vs_BAN-W_2nd-T20I_live_landscape_thumb.jpg",
       "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/criclive1112/ENG/master.m3u8?hdnea=exp=1797097429~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=25a082cc850cae794476f023bde50016d112d4a03686fd6042718f852457e077",
