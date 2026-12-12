@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "12/12/2026, 6:43:23 pm",
+  "updatedAt": "12/12/2026, 6:49:42 pm",
   "total_matches": 9,
   "live_matches": 3,
   "matches": [
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797123943~acl=/*~id=89688073067331952619330047787725~hmac=1c8eed6aef5defc9a9fdad1a0ed6ad63a8c2d032a353d08a55545d14f3415adb",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797123943~acl=/*~id=89688073067331952619330047787725~hmac=1c8eed6aef5defc9a9fdad1a0ed6ad63a8c2d032a353d08a55545d14f3415adb",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797123943~acl=/*~id=89688073067331952619330047787725~hmac=1c8eed6aef5defc9a9fdad1a0ed6ad63a8c2d032a353d08a55545d14f3415adb"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262"
     },
     {
       "match_id": "1090559055_HIN",
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797123943~acl=/*~id=89688073067331952619330047787725~hmac=1c8eed6aef5defc9a9fdad1a0ed6ad63a8c2d032a353d08a55545d14f3415adb",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797123943~acl=/*~id=89688073067331952619330047787725~hmac=1c8eed6aef5defc9a9fdad1a0ed6ad63a8c2d032a353d08a55545d14f3415adb",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797123943~acl=/*~id=89688073067331952619330047787725~hmac=1c8eed6aef5defc9a9fdad1a0ed6ad63a8c2d032a353d08a55545d14f3415adb"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262"
     },
     {
       "match_id": "1090558968",
