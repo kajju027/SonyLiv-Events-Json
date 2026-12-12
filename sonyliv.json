@@ -1,9 +1,9 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "12/12/2026, 1:22:42 pm",
-  "total_matches": 7,
-  "live_matches": 1,
+  "updatedAt": "12/12/2026, 1:32:58 pm",
+  "total_matches": 8,
+  "live_matches": 2,
   "matches": [
     {
       "match_id": "1090559048_ENG",
@@ -17,6 +17,19 @@
       "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797111759~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=93504a0ae9f79bb4e36b51ffa5360f8812fc9945fcf1350d5930026655ee0c7b",
       "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797111759~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=93504a0ae9f79bb4e36b51ffa5360f8812fc9945fcf1350d5930026655ee0c7b",
       "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797111759~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=93504a0ae9f79bb4e36b51ffa5360f8812fc9945fcf1350d5930026655ee0c7b"
+    },
+    {
+      "match_id": "1090559051_ENG",
+      "event_name": "DP World Tour",
+      "match_name": "AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Golf",
+      "digital_broadcast": "LIV",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797105758~acl=/*~id=13111250548993307364856899750601~hmac=5f2eb2458cccac5575db788f56eed28d234ea0f67bf9943d979794f424d72562",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797105758~acl=/*~id=13111250548993307364856899750601~hmac=5f2eb2458cccac5575db788f56eed28d234ea0f67bf9943d979794f424d72562",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797105758~acl=/*~id=13111250548993307364856899750601~hmac=5f2eb2458cccac5575db788f56eed28d234ea0f67bf9943d979794f424d72562"
     },
     {
       "match_id": "1090558968",
