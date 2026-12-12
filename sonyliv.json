@@ -1,10 +1,23 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "11/12/2026, 7:23:45 pm",
-  "total_matches": 6,
-  "live_matches": 0,
+  "updatedAt": "12/12/2026, 5:32:42 am",
+  "total_matches": 7,
+  "live_matches": 1,
   "matches": [
+    {
+      "match_id": "1090559047_ENG",
+      "event_name": "Bangladesh Women's Tour of New Zealand 2026",
+      "match_name": "2nd T20I - 12 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Cricket",
+      "digital_broadcast": "Sony Sports Ten 5",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797074812479_NZ-W_vs_BAN-W_2nd-T20I_live_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797076670~acl=/*~id=89324041377300263701335142133248~hmac=d8736267acd13adae8b9cd252b61932f29e0fd284771d3811cb4b83052359c0e",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797076670~acl=/*~id=89324041377300263701335142133248~hmac=d8736267acd13adae8b9cd252b61932f29e0fd284771d3811cb4b83052359c0e",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797076670~acl=/*~id=89324041377300263701335142133248~hmac=d8736267acd13adae8b9cd252b61932f29e0fd284771d3811cb4b83052359c0e"
+    },
     {
       "match_id": "1090558968",
       "event_name": "Upcoming - India vs Pakistan - DP World Women's U19 Asia Cup 2026",
