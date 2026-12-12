@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "12/12/2026, 5:22:54 pm",
+  "updatedAt": "12/12/2026, 5:53:32 pm",
   "total_matches": 8,
   "live_matches": 2,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "LIV",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/master.m3u8?hdnea=exp=1797126168~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=db7e0052319beeab44254496b0b81dcd8aad0ef6eb4af7915f9bcf0e5d45026e",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/master.m3u8?hdnea=exp=1797126168~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=db7e0052319beeab44254496b0b81dcd8aad0ef6eb4af7915f9bcf0e5d45026e",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/master.m3u8?hdnea=exp=1797126168~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=db7e0052319beeab44254496b0b81dcd8aad0ef6eb4af7915f9bcf0e5d45026e"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/master.m3u8?hdnea=exp=1797127995~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8236aef42a49ddecb911908a05c742f4dc771933fe6d3be065ebbf7e48db311e",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/master.m3u8?hdnea=exp=1797127995~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8236aef42a49ddecb911908a05c742f4dc771933fe6d3be065ebbf7e48db311e",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/master.m3u8?hdnea=exp=1797127995~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8236aef42a49ddecb911908a05c742f4dc771933fe6d3be065ebbf7e48db311e"
     },
     {
       "match_id": "1090559052_ENG",
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030972/1796984968433919_AWCU19_12Dec_Bangladesh_vs_Sri_Lanka_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797126168~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=db7e0052319beeab44254496b0b81dcd8aad0ef6eb4af7915f9bcf0e5d45026e",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797126168~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=db7e0052319beeab44254496b0b81dcd8aad0ef6eb4af7915f9bcf0e5d45026e",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797126168~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=db7e0052319beeab44254496b0b81dcd8aad0ef6eb4af7915f9bcf0e5d45026e"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797127995~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8236aef42a49ddecb911908a05c742f4dc771933fe6d3be065ebbf7e48db311e",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797127995~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8236aef42a49ddecb911908a05c742f4dc771933fe6d3be065ebbf7e48db311e",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797127995~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8236aef42a49ddecb911908a05c742f4dc771933fe6d3be065ebbf7e48db311e"
     },
     {
       "match_id": "1090558968",
