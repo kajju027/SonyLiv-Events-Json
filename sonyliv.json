@@ -1,8 +1,8 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "13/12/2026, 2:23:56 pm",
-  "total_matches": 7,
+  "updatedAt": "13/12/2026, 2:49:50 pm",
+  "total_matches": 3,
   "live_matches": 3,
   "matches": [
     {
@@ -19,12 +19,12 @@
       "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc"
     },
     {
-      "match_id": "1090559204_ENG",
+      "match_id": "live_2120301_ENG",
       "event_name": "DP World Tour",
-      "match_name": "AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]",
+      "match_name": "AfrAsia Bank Mauritius Open - Day 4 [ENG]",
       "status": "Live",
-      "category": "Golf",
-      "digital_broadcast": "LIV",
+      "category": "Sports",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg",
       "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc",
@@ -32,69 +32,17 @@
       "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc"
     },
     {
-      "match_id": "1090559214_ENG",
+      "match_id": "live_2022322_ENG",
       "event_name": "DP World Women's U19 Asia Cup 2026",
-      "match_name": "India vs Pakistan - 13 Dec 2026 [ENG]",
+      "match_name": "India vs Pakistan [ENG]",
       "status": "Live",
       "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg",
       "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc",
       "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc",
       "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc"
-    },
-    {
-      "match_id": "1090558161",
-      "event_name": "Upcoming - MG Indian Super League 2026-27",
-      "match_name": "",
-      "status": "Upcoming",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030863/1796819257560767_ISL_26_Mumbai-City-FC-vs-East-Bengal-FC_promo_Tonight_landscape_thumb.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
-    },
-    {
-      "match_id": "1090557668",
-      "event_name": "Upcoming - Asia Cup 2027",
-      "match_name": "",
-      "status": "Upcoming",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
-    },
-    {
-      "match_id": "1090558173",
-      "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026",
-      "match_name": "",
-      "status": "Upcoming",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030573/1796309256084722_womens_u19_Asia_cup_landscape_thumbnail.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
-    },
-    {
-      "match_id": "1090558174",
-      "event_name": "Upcoming - DP World Asia Cup 2027",
-      "match_name": "",
-      "status": "Upcoming",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
     }
   ]
 }
