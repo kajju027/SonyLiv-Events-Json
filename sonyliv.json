@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "13/12/2026, 6:30:31 pm",
+  "updatedAt": "13/12/2026, 6:40:43 pm",
   "total_matches": 10,
   "live_matches": 6,
   "matches": [
@@ -19,12 +19,12 @@
       "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797216109~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62dca45651b516cc5968e42c14c428108ea75ba62f35def6a45a53d85ef70bd2"
     },
     {
-      "match_id": "1090559204_ENG",
+      "match_id": "live_2120301_ENG",
       "event_name": "DP World Tour",
-      "match_name": "AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]",
+      "match_name": "AfrAsia Bank Mauritius Open - Day 4 [ENG]",
       "status": "Live",
-      "category": "Golf",
-      "digital_broadcast": "LIV",
+      "category": "Sports",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg",
       "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797216109~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62dca45651b516cc5968e42c14c428108ea75ba62f35def6a45a53d85ef70bd2",
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796237449296912_ISL26_Churchill_BrothersFC_vs_FCGoa_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0"
     },
     {
       "match_id": "1090559236_HIN",
@@ -53,9 +53,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796237449296912_ISL26_Churchill_BrothersFC_vs_FCGoa_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0"
     },
     {
       "match_id": "1090559232_HIN",
@@ -66,9 +66,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0"
     },
     {
       "match_id": "1090559232_BEN",
@@ -79,9 +79,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "BANGLA",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797210005~acl=/*~id=65027898293050191581340119002307~hmac=e97b7a7a1547e051935b545eb2e0870154b5435a372422428b349107990ef666"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0"
     },
     {
       "match_id": "1090557668",
