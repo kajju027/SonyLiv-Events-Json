@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "13/12/2026, 10:15:37 pm",
-  "total_matches": 5,
-  "live_matches": 1,
+  "updatedAt": "13/12/2026, 10:20:45 pm",
+  "total_matches": 4,
+  "live_matches": 0,
   "matches": [
-    {
-      "match_id": "live_2120303_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Churchill Brothers FC vs FC Goa [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Network",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796237449296912_ISL26_Churchill_BrothersFC_vs_FCGoa_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive1312/ENG/master.m3u8?hdnea=exp=1797228830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=35a6faacb7169b884632f77351ae081d21f6ab43026bf1f14e452a0bbc9a09c1",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive1312/ENG/master.m3u8?hdnea=exp=1797228830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=35a6faacb7169b884632f77351ae081d21f6ab43026bf1f14e452a0bbc9a09c1",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive1312/ENG/master.m3u8?hdnea=exp=1797228830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=35a6faacb7169b884632f77351ae081d21f6ab43026bf1f14e452a0bbc9a09c1"
-    },
     {
       "match_id": "1090557668",
       "event_name": "Upcoming - Asia Cup 2027",
