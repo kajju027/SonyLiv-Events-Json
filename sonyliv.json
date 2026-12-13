@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "13/12/2026, 9:13:04 pm",
+  "updatedAt": "13/12/2026, 9:23:40 pm",
   "total_matches": 6,
   "live_matches": 2,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796237449296912_ISL26_Churchill_BrothersFC_vs_FCGoa_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive1312/ENG/master.m3u8?hdnea=exp=1797225226~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4aeb92313d841277c8f6cb274d324dbe87caa8e185205536a49b01c8cd3c41a0",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive1312/ENG/master.m3u8?hdnea=exp=1797225226~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4aeb92313d841277c8f6cb274d324dbe87caa8e185205536a49b01c8cd3c41a0",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive1312/ENG/master.m3u8?hdnea=exp=1797225226~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4aeb92313d841277c8f6cb274d324dbe87caa8e185205536a49b01c8cd3c41a0"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive1312/ENG/master.m3u8?hdnea=exp=1797227027~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1213f875846a16866c18f390d588e5922a8b6821db7ee41db16870c7a7aaba99",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive1312/ENG/master.m3u8?hdnea=exp=1797227027~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1213f875846a16866c18f390d588e5922a8b6821db7ee41db16870c7a7aaba99",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive1312/ENG/master.m3u8?hdnea=exp=1797227027~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1213f875846a16866c18f390d588e5922a8b6821db7ee41db16870c7a7aaba99"
     },
     {
       "match_id": "1090559236_HIN",
