@@ -1,10 +1,23 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "13/12/2026, 5:44:33 pm",
+  "updatedAt": "13/12/2026, 5:51:45 pm",
   "total_matches": 9,
   "live_matches": 5,
   "matches": [
+    {
+      "match_id": "1090559232_ENG",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Mumbai City FC vs East Bengal FC - 13 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70"
+    },
     {
       "match_id": "1090559214_ENG",
       "event_name": "DP World Women's U19 Asia Cup 2026",
@@ -14,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797212585~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=da8e116812784ac36f4a5c60d74174631dd1acb949cea976462e50b2d425ae72",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797212585~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=da8e116812784ac36f4a5c60d74174631dd1acb949cea976462e50b2d425ae72",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797212585~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=da8e116812784ac36f4a5c60d74174631dd1acb949cea976462e50b2d425ae72"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70"
     },
     {
       "match_id": "1090559204_ENG",
@@ -27,22 +40,9 @@
       "digital_broadcast": "LIV",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797212585~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=da8e116812784ac36f4a5c60d74174631dd1acb949cea976462e50b2d425ae72",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797212585~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=da8e116812784ac36f4a5c60d74174631dd1acb949cea976462e50b2d425ae72",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797212585~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=da8e116812784ac36f4a5c60d74174631dd1acb949cea976462e50b2d425ae72"
-    },
-    {
-      "match_id": "1090559232_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Mumbai City FC vs East Bengal FC - 13 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797212585~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=da8e116812784ac36f4a5c60d74174631dd1acb949cea976462e50b2d425ae72",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797212585~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=da8e116812784ac36f4a5c60d74174631dd1acb949cea976462e50b2d425ae72",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797212585~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=da8e116812784ac36f4a5c60d74174631dd1acb949cea976462e50b2d425ae72"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70"
     },
     {
       "match_id": "1090559232_HIN",
