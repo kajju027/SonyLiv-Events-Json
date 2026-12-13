@@ -1,9 +1,9 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "13/12/2026, 6:20:16 pm",
-  "total_matches": 9,
-  "live_matches": 5,
+  "updatedAt": "13/12/2026, 6:25:25 pm",
+  "total_matches": 8,
+  "live_matches": 4,
   "matches": [
     {
       "match_id": "1090559232_ENG",
@@ -14,22 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70"
-    },
-    {
-      "match_id": "live_2022322_ENG",
-      "event_name": "DP World Women's U19 Asia Cup 2026",
-      "match_name": "India vs Pakistan [ENG]",
-      "status": "Live",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Network",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797216109~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62dca45651b516cc5968e42c14c428108ea75ba62f35def6a45a53d85ef70bd2",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797216109~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62dca45651b516cc5968e42c14c428108ea75ba62f35def6a45a53d85ef70bd2",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797216109~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62dca45651b516cc5968e42c14c428108ea75ba62f35def6a45a53d85ef70bd2"
     },
     {
       "match_id": "1090559204_ENG",
@@ -40,9 +27,9 @@
       "digital_broadcast": "LIV",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797216109~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62dca45651b516cc5968e42c14c428108ea75ba62f35def6a45a53d85ef70bd2",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797216109~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62dca45651b516cc5968e42c14c428108ea75ba62f35def6a45a53d85ef70bd2",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797216109~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62dca45651b516cc5968e42c14c428108ea75ba62f35def6a45a53d85ef70bd2"
     },
     {
       "match_id": "1090559232_HIN",
