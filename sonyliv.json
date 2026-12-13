@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "13/12/2026, 2:18:49 pm",
+  "updatedAt": "13/12/2026, 2:23:56 pm",
   "total_matches": 7,
   "live_matches": 3,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc"
     },
     {
       "match_id": "1090559204_ENG",
@@ -27,9 +27,9 @@
       "digital_broadcast": "LIV",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc"
     },
     {
       "match_id": "1090559214_ENG",
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797201812~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9e59506741dc66eb09607c1ba7c0cb36ed4e4e3ddede4017ec8f716be23f09fc"
     },
     {
       "match_id": "1090558161",
