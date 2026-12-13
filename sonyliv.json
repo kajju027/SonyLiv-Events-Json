@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "13/12/2026, 1:21:50 pm",
+  "updatedAt": "13/12/2026, 1:53:01 pm",
   "total_matches": 7,
   "live_matches": 2,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797198173~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2bd8c866fed2121c83fae2595e9715063e78b11ad807ab4c5277add5c0f20a16",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797198173~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2bd8c866fed2121c83fae2595e9715063e78b11ad807ab4c5277add5c0f20a16",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797198173~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2bd8c866fed2121c83fae2595e9715063e78b11ad807ab4c5277add5c0f20a16"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e"
     },
     {
       "match_id": "1090559204_ENG",
@@ -27,9 +27,9 @@
       "digital_broadcast": "LIV",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797198173~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2bd8c866fed2121c83fae2595e9715063e78b11ad807ab4c5277add5c0f20a16",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797198173~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2bd8c866fed2121c83fae2595e9715063e78b11ad807ab4c5277add5c0f20a16",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797198173~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2bd8c866fed2121c83fae2595e9715063e78b11ad807ab4c5277add5c0f20a16"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797199958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=792e00c0693af78b1d774839a2b8f5d42bee45ab430f0fd5b32392c2c01d950e"
     },
     {
       "match_id": "1090558968",
