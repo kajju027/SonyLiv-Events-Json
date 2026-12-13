@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "13/12/2026, 5:54:46 pm",
+  "updatedAt": "13/12/2026, 6:04:58 pm",
   "total_matches": 9,
   "live_matches": 5,
   "matches": [
@@ -19,12 +19,12 @@
       "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70"
     },
     {
-      "match_id": "1090559214_ENG",
+      "match_id": "live_2022322_ENG",
       "event_name": "DP World Women's U19 Asia Cup 2026",
-      "match_name": "India vs Pakistan - 13 Dec 2026 [ENG]",
+      "match_name": "India vs Pakistan [ENG]",
       "status": "Live",
       "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg",
       "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70",
@@ -53,9 +53,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797207579~acl=/*~id=64251466416731213167191165608124~hmac=4e5196a2529bbaf8a0abe186c14e368a1c382d4486ed0207734f9c68659a8484",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797207579~acl=/*~id=64251466416731213167191165608124~hmac=4e5196a2529bbaf8a0abe186c14e368a1c382d4486ed0207734f9c68659a8484",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797207579~acl=/*~id=64251466416731213167191165608124~hmac=4e5196a2529bbaf8a0abe186c14e368a1c382d4486ed0207734f9c68659a8484"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797208185~acl=/*~id=48564597901801874660774450361704~hmac=28e1b04810d8438990599e7b2822dd157c18f6031da95ed8f57e9904e2d86756",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797208185~acl=/*~id=48564597901801874660774450361704~hmac=28e1b04810d8438990599e7b2822dd157c18f6031da95ed8f57e9904e2d86756",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797208185~acl=/*~id=48564597901801874660774450361704~hmac=28e1b04810d8438990599e7b2822dd157c18f6031da95ed8f57e9904e2d86756"
     },
     {
       "match_id": "1090559232_BEN",
@@ -66,9 +66,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "BANGLA",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797207579~acl=/*~id=64251466416731213167191165608124~hmac=4e5196a2529bbaf8a0abe186c14e368a1c382d4486ed0207734f9c68659a8484",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797207579~acl=/*~id=64251466416731213167191165608124~hmac=4e5196a2529bbaf8a0abe186c14e368a1c382d4486ed0207734f9c68659a8484",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797207579~acl=/*~id=64251466416731213167191165608124~hmac=4e5196a2529bbaf8a0abe186c14e368a1c382d4486ed0207734f9c68659a8484"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797208185~acl=/*~id=48564597901801874660774450361704~hmac=28e1b04810d8438990599e7b2822dd157c18f6031da95ed8f57e9904e2d86756",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797208185~acl=/*~id=48564597901801874660774450361704~hmac=28e1b04810d8438990599e7b2822dd157c18f6031da95ed8f57e9904e2d86756",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797208185~acl=/*~id=48564597901801874660774450361704~hmac=28e1b04810d8438990599e7b2822dd157c18f6031da95ed8f57e9904e2d86756"
     },
     {
       "match_id": "1090558161",
