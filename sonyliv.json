@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "13/12/2026, 10:26:40 am",
+  "updatedAt": "13/12/2026, 10:36:55 am",
   "total_matches": 11,
   "live_matches": 6,
   "matches": [
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0"
     },
     {
       "match_id": "1090559173_TAM",
@@ -53,9 +53,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "TAMIL",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0"
     },
     {
       "match_id": "1090559173_TEL",
@@ -66,9 +66,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "TELUGU",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0"
     },
     {
       "match_id": "1090559173_KAN",
@@ -79,9 +79,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "KANNADA",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0"
     },
     {
       "match_id": "1090558968",
