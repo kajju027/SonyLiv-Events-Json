@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "13/12/2026, 9:18:52 am",
+  "updatedAt": "13/12/2026, 9:24:54 am",
   "total_matches": 10,
   "live_matches": 5,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/master.m3u8?hdnea=exp=1797182031~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ec1f19e6152a5339e8166eeae3c8fd12a76ce565566d7fe2c72bb588d3b0f91d",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/master.m3u8?hdnea=exp=1797182031~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ec1f19e6152a5339e8166eeae3c8fd12a76ce565566d7fe2c72bb588d3b0f91d",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/master.m3u8?hdnea=exp=1797182031~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ec1f19e6152a5339e8166eeae3c8fd12a76ce565566d7fe2c72bb588d3b0f91d"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/master.m3u8?hdnea=exp=1797183833~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ea0688fed00a5dca4b568b3db289f67869a8eeba3327c864cd10cd59dee5299b",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/master.m3u8?hdnea=exp=1797183833~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ea0688fed00a5dca4b568b3db289f67869a8eeba3327c864cd10cd59dee5299b",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/master.m3u8?hdnea=exp=1797183833~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ea0688fed00a5dca4b568b3db289f67869a8eeba3327c864cd10cd59dee5299b"
     },
     {
       "match_id": "1090559173_HIN",
