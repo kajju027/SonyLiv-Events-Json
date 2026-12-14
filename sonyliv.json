@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "14/12/2026, 10:55:35 am",
+  "updatedAt": "14/12/2026, 11:01:50 am",
   "total_matches": 5,
   "live_matches": 1,
   "matches": [
@@ -17,6 +17,19 @@
       "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797275558~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=345381cfb0b75168d071139a114a1d2239395fc2a530476ddb6f58c135732a34",
       "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797275558~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=345381cfb0b75168d071139a114a1d2239395fc2a530476ddb6f58c135732a34",
       "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797275558~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=345381cfb0b75168d071139a114a1d2239395fc2a530476ddb6f58c135732a34"
+    },
+    {
+      "match_id": "1090558173",
+      "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026",
+      "match_name": "",
+      "status": "Upcoming",
+      "category": "Cricket",
+      "digital_broadcast": "Sony Sports Ten 5",
+      "language": "HINDI",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031061/1797223564431166_AWCU19_India_vs_Thailand_Promo_landscape_thumb_dated.jpg",
+      "dai_url": "",
+      "pub_url": "",
+      "video_url": ""
     },
     {
       "match_id": "1090558161",
@@ -40,19 +53,6 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
-    },
-    {
-      "match_id": "1090558173",
-      "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026",
-      "match_name": "",
-      "status": "Upcoming",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030573/1796309256084722_womens_u19_Asia_cup_landscape_thumbnail.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
