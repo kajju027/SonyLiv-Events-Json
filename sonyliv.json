@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "14/12/2026, 7:37:40 pm",
+  "updatedAt": "14/12/2026, 7:48:20 pm",
   "total_matches": 8,
   "live_matches": 3,
   "matches": [
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797300222~acl=/*~id=56842578686924895407393431378716~hmac=a12e44f4388474c61ad5d0920686f6d59a99bed579ff6fd35e6cd939cdb2544b",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797300222~acl=/*~id=56842578686924895407393431378716~hmac=a12e44f4388474c61ad5d0920686f6d59a99bed579ff6fd35e6cd939cdb2544b",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797300222~acl=/*~id=56842578686924895407393431378716~hmac=a12e44f4388474c61ad5d0920686f6d59a99bed579ff6fd35e6cd939cdb2544b"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797300829~acl=/*~id=96245931800089434347337635721041~hmac=fdbe2985ea62be96e820a16c23dfab28673ef027a0432ef8fb29c915ec30090f",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797300829~acl=/*~id=96245931800089434347337635721041~hmac=fdbe2985ea62be96e820a16c23dfab28673ef027a0432ef8fb29c915ec30090f",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797300829~acl=/*~id=96245931800089434347337635721041~hmac=fdbe2985ea62be96e820a16c23dfab28673ef027a0432ef8fb29c915ec30090f"
     },
     {
       "match_id": "1090559309_MAL",
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "MALAYALAM",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797300222~acl=/*~id=56842578686924895407393431378716~hmac=a12e44f4388474c61ad5d0920686f6d59a99bed579ff6fd35e6cd939cdb2544b",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797300222~acl=/*~id=56842578686924895407393431378716~hmac=a12e44f4388474c61ad5d0920686f6d59a99bed579ff6fd35e6cd939cdb2544b",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797300222~acl=/*~id=56842578686924895407393431378716~hmac=a12e44f4388474c61ad5d0920686f6d59a99bed579ff6fd35e6cd939cdb2544b"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797300829~acl=/*~id=96245931800089434347337635721041~hmac=fdbe2985ea62be96e820a16c23dfab28673ef027a0432ef8fb29c915ec30090f",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797300829~acl=/*~id=96245931800089434347337635721041~hmac=fdbe2985ea62be96e820a16c23dfab28673ef027a0432ef8fb29c915ec30090f",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797300829~acl=/*~id=96245931800089434347337635721041~hmac=fdbe2985ea62be96e820a16c23dfab28673ef027a0432ef8fb29c915ec30090f"
     },
     {
       "match_id": "1090559407",
