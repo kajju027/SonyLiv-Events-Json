@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "14/12/2026, 1:54:48 pm",
-  "total_matches": 6,
-  "live_matches": 2,
+  "updatedAt": "14/12/2026, 1:55:27 pm",
+  "total_matches": 5,
+  "live_matches": 1,
   "matches": [
-    {
-      "match_id": "live_2022321_ENG",
-      "event_name": "DP World Women's U19 Asia Cup 2026",
-      "match_name": "Sri Lanka vs UAE [ENG]",
-      "status": "Live",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Network",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030982/1796989686460392_AWCU19_14Dec_Sri_Lanka_vs_UAE_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797284567~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9c206b12ad41be1d9a9497c5c45d65693eebad581caa2c1e6ee37432ec7e211c",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797284567~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9c206b12ad41be1d9a9497c5c45d65693eebad581caa2c1e6ee37432ec7e211c",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797284567~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9c206b12ad41be1d9a9497c5c45d65693eebad581caa2c1e6ee37432ec7e211c"
-    },
     {
       "match_id": "1090559299_ENG",
       "event_name": "DP World Women's U19 Asia Cup 2026",
