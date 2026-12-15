@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "15/12/2026, 10:55:00 am",
+  "updatedAt": "15/12/2026, 11:20:34 am",
   "total_matches": 6,
   "live_matches": 2,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797257141479_NZ-W_vs_BAN-W_3rd-T20I_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797362030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7242c9c290978a7a330ea9903f02e32a5f1b8f6615e4315ffa0c162d74e1da3c",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797362030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7242c9c290978a7a330ea9903f02e32a5f1b8f6615e4315ffa0c162d74e1da3c",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797362030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7242c9c290978a7a330ea9903f02e32a5f1b8f6615e4315ffa0c162d74e1da3c"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797363706~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c70be8fa8b397d6235a8c3af06203c130bb9b851f5daae83c807ccca5440db31",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797363706~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c70be8fa8b397d6235a8c3af06203c130bb9b851f5daae83c807ccca5440db31",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797363706~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c70be8fa8b397d6235a8c3af06203c130bb9b851f5daae83c807ccca5440db31"
     },
     {
       "match_id": "1090559343_ENG",
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797362030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7242c9c290978a7a330ea9903f02e32a5f1b8f6615e4315ffa0c162d74e1da3c",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797362030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7242c9c290978a7a330ea9903f02e32a5f1b8f6615e4315ffa0c162d74e1da3c",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797362030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7242c9c290978a7a330ea9903f02e32a5f1b8f6615e4315ffa0c162d74e1da3c"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797363706~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c70be8fa8b397d6235a8c3af06203c130bb9b851f5daae83c807ccca5440db31",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797363706~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c70be8fa8b397d6235a8c3af06203c130bb9b851f5daae83c807ccca5440db31",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797363706~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c70be8fa8b397d6235a8c3af06203c130bb9b851f5daae83c807ccca5440db31"
     },
     {
       "match_id": "1090558161",
