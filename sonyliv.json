@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "15/12/2026, 9:54:57 am",
+  "updatedAt": "15/12/2026, 10:14:14 am",
   "total_matches": 6,
   "live_matches": 2,
   "matches": [
@@ -19,17 +19,17 @@
       "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797358428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8ee0baabe3183da6b3e47b6bea7e4100e81e3fa8c52b91907a93ed350660a2a7"
     },
     {
-      "match_id": "1090559343",
+      "match_id": "1090559343_ENG",
       "event_name": "DP World Women's U19 Asia Cup 2026",
-      "match_name": "India vs Thailand - 15 Dec 2026",
+      "match_name": "India vs Thailand - 15 Dec 2026 [ENG]",
       "status": "Live",
       "category": "Cricket",
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352959~acl=/*~id=36782180244991813395953102875346~hmac=741e5119cb5563f2ddb4f36e8474ff8c1a50057126ca2274dec99ce02056c313",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352959~acl=/*~id=36782180244991813395953102875346~hmac=741e5119cb5563f2ddb4f36e8474ff8c1a50057126ca2274dec99ce02056c313",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352959~acl=/*~id=36782180244991813395953102875346~hmac=741e5119cb5563f2ddb4f36e8474ff8c1a50057126ca2274dec99ce02056c313"
     },
     {
       "match_id": "1090558161",
