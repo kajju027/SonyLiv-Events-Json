@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "16/12/2026, 5:34:12 pm",
+  "updatedAt": "16/12/2026, 5:44:26 pm",
   "total_matches": 8,
   "live_matches": 4,
   "matches": [
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797465646~acl=/*~id=20925971231116883493566630324078~hmac=4521b1bcc7d4e2934837a83653f4f45a90b1c628f04e8f0036b0b5a20d2c6f90",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797465646~acl=/*~id=20925971231116883493566630324078~hmac=4521b1bcc7d4e2934837a83653f4f45a90b1c628f04e8f0036b0b5a20d2c6f90",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797465646~acl=/*~id=20925971231116883493566630324078~hmac=4521b1bcc7d4e2934837a83653f4f45a90b1c628f04e8f0036b0b5a20d2c6f90"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797466252~acl=/*~id=72321666269218875815067505826487~hmac=7b54f9651f7655fafd1223e9971873ad18fdd03d2866ee61805086312ca0f76e",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797466252~acl=/*~id=72321666269218875815067505826487~hmac=7b54f9651f7655fafd1223e9971873ad18fdd03d2866ee61805086312ca0f76e",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797466252~acl=/*~id=72321666269218875815067505826487~hmac=7b54f9651f7655fafd1223e9971873ad18fdd03d2866ee61805086312ca0f76e"
     },
     {
       "match_id": "1090559495_TAM",
@@ -53,9 +53,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "TAMIL",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797465646~acl=/*~id=20925971231116883493566630324078~hmac=4521b1bcc7d4e2934837a83653f4f45a90b1c628f04e8f0036b0b5a20d2c6f90",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797465646~acl=/*~id=20925971231116883493566630324078~hmac=4521b1bcc7d4e2934837a83653f4f45a90b1c628f04e8f0036b0b5a20d2c6f90",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797465646~acl=/*~id=20925971231116883493566630324078~hmac=4521b1bcc7d4e2934837a83653f4f45a90b1c628f04e8f0036b0b5a20d2c6f90"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797466252~acl=/*~id=72321666269218875815067505826487~hmac=7b54f9651f7655fafd1223e9971873ad18fdd03d2866ee61805086312ca0f76e",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797466252~acl=/*~id=72321666269218875815067505826487~hmac=7b54f9651f7655fafd1223e9971873ad18fdd03d2866ee61805086312ca0f76e",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797466252~acl=/*~id=72321666269218875815067505826487~hmac=7b54f9651f7655fafd1223e9971873ad18fdd03d2866ee61805086312ca0f76e"
     },
     {
       "match_id": "1090558161",
