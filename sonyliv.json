@@ -1,9 +1,9 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "16/12/2026, 7:16:28 pm",
-  "total_matches": 7,
-  "live_matches": 3,
+  "updatedAt": "16/12/2026, 7:21:37 pm",
+  "total_matches": 6,
+  "live_matches": 2,
   "matches": [
     {
       "match_id": "1090559515_ENG",
@@ -14,22 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797477232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f1ed0f106317b3fe8c700141aae6dfcd2a654316411efa5c319c7d9f31c09d48",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797477232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f1ed0f106317b3fe8c700141aae6dfcd2a654316411efa5c319c7d9f31c09d48",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797477232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f1ed0f106317b3fe8c700141aae6dfcd2a654316411efa5c319c7d9f31c09d48"
-    },
-    {
-      "match_id": "live_2120304_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Chennaiyin FC vs Inter Kashi [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Network",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797477232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f1ed0f106317b3fe8c700141aae6dfcd2a654316411efa5c319c7d9f31c09d48",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797477232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f1ed0f106317b3fe8c700141aae6dfcd2a654316411efa5c319c7d9f31c09d48",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797477232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f1ed0f106317b3fe8c700141aae6dfcd2a654316411efa5c319c7d9f31c09d48"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797479027~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ddb5423e5668fd5457a89e73e91640b96a14c8b7be38878c48b444cbc82d5631",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797479027~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ddb5423e5668fd5457a89e73e91640b96a14c8b7be38878c48b444cbc82d5631",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797479027~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ddb5423e5668fd5457a89e73e91640b96a14c8b7be38878c48b444cbc82d5631"
     },
     {
       "match_id": "1090559515_HIN",
