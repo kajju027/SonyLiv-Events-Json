@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "16/12/2026, 4:43:42 pm",
+  "updatedAt": "16/12/2026, 4:53:58 pm",
   "total_matches": 8,
   "live_matches": 4,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797468234~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dcd2690d90aca59475465badbc2f836872d3172efd3e935b8aa5cd930c5a54d0",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797468234~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dcd2690d90aca59475465badbc2f836872d3172efd3e935b8aa5cd930c5a54d0",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797468234~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dcd2690d90aca59475465badbc2f836872d3172efd3e935b8aa5cd930c5a54d0"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797469924~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d4208dc044b54906189a685c0c36483cf4390c882d93f2ca102805752b2ead28",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797469924~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d4208dc044b54906189a685c0c36483cf4390c882d93f2ca102805752b2ead28",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797469924~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d4208dc044b54906189a685c0c36483cf4390c882d93f2ca102805752b2ead28"
     },
     {
       "match_id": "1090559492_ENG",
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031035/1797142168387720_AWCU19_15Dec_Sri_Lanka_vs_Nepal_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797468234~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dcd2690d90aca59475465badbc2f836872d3172efd3e935b8aa5cd930c5a54d0",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797468234~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dcd2690d90aca59475465badbc2f836872d3172efd3e935b8aa5cd930c5a54d0",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797468234~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dcd2690d90aca59475465badbc2f836872d3172efd3e935b8aa5cd930c5a54d0"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797469925~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c3cf65ccb663452ac0ed7e0c264dfb8f18cda3e85162c3fedb8181bbe27bbd5f",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797469925~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c3cf65ccb663452ac0ed7e0c264dfb8f18cda3e85162c3fedb8181bbe27bbd5f",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797469925~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c3cf65ccb663452ac0ed7e0c264dfb8f18cda3e85162c3fedb8181bbe27bbd5f"
     },
     {
       "match_id": "1090559495_HIN",
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797462610~acl=/*~id=27096626058227895331622718408465~hmac=120ad2044d686ab61689ff70d526bba278999eec364f2f298ad193e3a69d4bde",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797462610~acl=/*~id=27096626058227895331622718408465~hmac=120ad2044d686ab61689ff70d526bba278999eec364f2f298ad193e3a69d4bde",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797462610~acl=/*~id=27096626058227895331622718408465~hmac=120ad2044d686ab61689ff70d526bba278999eec364f2f298ad193e3a69d4bde"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797463218~acl=/*~id=82099313713404377106579452734208~hmac=cd22d27367f36af7e5619372d91e1d5747a46570c423870caa91747fb895f4ea",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797463218~acl=/*~id=82099313713404377106579452734208~hmac=cd22d27367f36af7e5619372d91e1d5747a46570c423870caa91747fb895f4ea",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797463218~acl=/*~id=82099313713404377106579452734208~hmac=cd22d27367f36af7e5619372d91e1d5747a46570c423870caa91747fb895f4ea"
     },
     {
       "match_id": "1090559495_TAM",
@@ -53,9 +53,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "TAMIL",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797462610~acl=/*~id=27096626058227895331622718408465~hmac=120ad2044d686ab61689ff70d526bba278999eec364f2f298ad193e3a69d4bde",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797462610~acl=/*~id=27096626058227895331622718408465~hmac=120ad2044d686ab61689ff70d526bba278999eec364f2f298ad193e3a69d4bde",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797462610~acl=/*~id=27096626058227895331622718408465~hmac=120ad2044d686ab61689ff70d526bba278999eec364f2f298ad193e3a69d4bde"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797463218~acl=/*~id=82099313713404377106579452734208~hmac=cd22d27367f36af7e5619372d91e1d5747a46570c423870caa91747fb895f4ea",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797463218~acl=/*~id=82099313713404377106579452734208~hmac=cd22d27367f36af7e5619372d91e1d5747a46570c423870caa91747fb895f4ea",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797463218~acl=/*~id=82099313713404377106579452734208~hmac=cd22d27367f36af7e5619372d91e1d5747a46570c423870caa91747fb895f4ea"
     },
     {
       "match_id": "1090558161",
