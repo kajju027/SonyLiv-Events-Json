@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "17/12/2026, 6:46:16 pm",
+  "updatedAt": "17/12/2026, 6:56:32 pm",
   "total_matches": 11,
   "live_matches": 6,
   "matches": [
@@ -14,35 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797561821~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=124b745b4e7eb92416723d6511f6b4d2680e023ec695a738057e2595d9597603",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797561821~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=124b745b4e7eb92416723d6511f6b4d2680e023ec695a738057e2595d9597603",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797561821~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=124b745b4e7eb92416723d6511f6b4d2680e023ec695a738057e2595d9597603"
-    },
-    {
-      "match_id": "1090559617_HIN",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [HIN]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6"
-    },
-    {
-      "match_id": "1090559617_BEN",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [BEN]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "BANGLA",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797563637~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f8afb11053f90a4225ec9846cfe1e77627a5a56c297196d4f92ae2e9504dfccb",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797563637~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f8afb11053f90a4225ec9846cfe1e77627a5a56c297196d4f92ae2e9504dfccb",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797563637~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f8afb11053f90a4225ec9846cfe1e77627a5a56c297196d4f92ae2e9504dfccb"
     },
     {
       "match_id": "1090559618_ENG",
@@ -53,9 +27,35 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive1712/ENG/master.m3u8?hdnea=exp=1797563637~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f8afb11053f90a4225ec9846cfe1e77627a5a56c297196d4f92ae2e9504dfccb",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive1712/ENG/master.m3u8?hdnea=exp=1797563637~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f8afb11053f90a4225ec9846cfe1e77627a5a56c297196d4f92ae2e9504dfccb",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive1712/ENG/master.m3u8?hdnea=exp=1797563637~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f8afb11053f90a4225ec9846cfe1e77627a5a56c297196d4f92ae2e9504dfccb"
+    },
+    {
+      "match_id": "1090559617_HIN",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [HIN]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "HINDI",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22"
+    },
+    {
+      "match_id": "1090559617_BEN",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [BEN]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "BANGLA",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22"
     },
     {
       "match_id": "1090559618_HIN",
@@ -66,9 +66,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22"
     },
     {
       "match_id": "1090559618_BEN",
@@ -79,9 +79,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "BANGLA",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797556560~acl=/*~id=77280135858641258312585260743512~hmac=d4ab7c2003444ac22f1c6f12c7de28d20c6fc30053b8905dab200bd386b61aa6"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797557167~acl=/*~id=78143922994107869857622177366387~hmac=9da4d62830a3664ab7b056e10b493a19e273d0c52d1b0f186571cbdba56a8f22"
     },
     {
       "match_id": "1090559778",
