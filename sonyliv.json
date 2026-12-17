@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "17/12/2026, 4:48:56 pm",
+  "updatedAt": "17/12/2026, 4:54:05 pm",
   "total_matches": 8,
   "live_matches": 3,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797554573~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c36fa7b0ab1d1f374fc45e9084b949adb5838eaf280d1b95a703df1cfaf4c39",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797554573~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c36fa7b0ab1d1f374fc45e9084b949adb5838eaf280d1b95a703df1cfaf4c39",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797554573~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4c36fa7b0ab1d1f374fc45e9084b949adb5838eaf280d1b95a703df1cfaf4c39"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797556382~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1d37c50a7b9891fa5e49d12eb19a07df3afa007f20bc02a533bf3783bdbf751d",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797556382~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1d37c50a7b9891fa5e49d12eb19a07df3afa007f20bc02a533bf3783bdbf751d",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797556382~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1d37c50a7b9891fa5e49d12eb19a07df3afa007f20bc02a533bf3783bdbf751d"
     },
     {
       "match_id": "1090559617_HIN",
