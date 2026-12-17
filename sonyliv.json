@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "18/12/2026, 3:25:09 am",
+  "updatedAt": "18/12/2026, 3:45:41 am",
   "total_matches": 21,
   "live_matches": 16,
   "matches": [
@@ -97,12 +97,12 @@
       "video_url": "https://sonydaime.akamaized.net/hls/live/2094587/footlive1712/ENG/master.m3u8?hdnea=exp=1797594234~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=778609d752c4ec6089e99f3bde0cb949364c16571c546758638bc78c432751d5"
     },
     {
-      "match_id": "1090559634_ENG",
+      "match_id": "live_2022317_ENG",
       "event_name": "UEFA Conference League 2026-27",
-      "match_name": "Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]",
+      "match_name": "Panathinaikos FC vs Brighton & Hove Albion [ENG]",
       "status": "Live",
       "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg",
       "dai_url": "https://sonydaime.akamaized.net/hls/live/2022317/footlive1712/ENG/master.m3u8?hdnea=exp=1797594234~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=778609d752c4ec6089e99f3bde0cb949364c16571c546758638bc78c432751d5",
