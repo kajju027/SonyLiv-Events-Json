@@ -1,17 +1,17 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "18/12/2026, 5:24:40 pm",
+  "updatedAt": "18/12/2026, 5:50:12 pm",
   "total_matches": 5,
   "live_matches": 1,
   "matches": [
     {
-      "match_id": "1090559743_ENG",
+      "match_id": "live_2022322_ENG",
       "event_name": "DP World Women's U19 Asia Cup 2026",
-      "match_name": "India vs Bangladesh - Semi-Final - 18 Dec 2026 [ENG]",
+      "match_name": "India vs Bangladesh - Semi-Final [ENG]",
       "status": "Live",
       "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
+      "digital_broadcast": "Sony Sports Network",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg",
       "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797644634~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bd4a37b35ec6b111a2da9c21f8d641d1c7bf318ba4dd57b50c76110947e5e4d0",
