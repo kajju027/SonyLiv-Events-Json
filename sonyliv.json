@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "18/12/2026, 12:22:51 pm",
+  "updatedAt": "18/12/2026, 12:53:32 pm",
   "total_matches": 6,
   "live_matches": 1,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031216/1797492194396749_AWCU19_18Dec_SF_SL_vs_PAK_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797626619~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=992f3053fcd4c08b7a792c4f64f01f79a5a24e10eea9c017bc92abfae8552203",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797626619~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=992f3053fcd4c08b7a792c4f64f01f79a5a24e10eea9c017bc92abfae8552203",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797626619~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=992f3053fcd4c08b7a792c4f64f01f79a5a24e10eea9c017bc92abfae8552203"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797628433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3ac4bd2a65017f99124c0a5d4e5af48c5dc9e606e9daab4406124de69ccc4fab",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797628433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3ac4bd2a65017f99124c0a5d4e5af48c5dc9e606e9daab4406124de69ccc4fab",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797628433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3ac4bd2a65017f99124c0a5d4e5af48c5dc9e606e9daab4406124de69ccc4fab"
     },
     {
       "match_id": "1090559778",
