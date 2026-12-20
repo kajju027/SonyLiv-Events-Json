@@ -1,22 +1,22 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "20/12/2026, 10:44:31 am",
+  "updatedAt": "20/12/2026, 1:28:14 pm",
   "total_matches": 4,
-  "live_matches": 0,
+  "live_matches": 1,
   "matches": [
     {
-      "match_id": "1090558173",
-      "event_name": "Upcoming - India vs Sri Lanka - Final - DP World Women's U19 Asia Cup 2026",
-      "match_name": "",
-      "status": "Upcoming",
+      "match_id": "1090560124_ENG",
+      "event_name": "DP World Women's U19 Asia Cup 2026",
+      "match_name": "Sri Lanka vs India - Final - 20 Dec 2026 [ENG]",
+      "status": "Live",
       "category": "Cricket",
       "digital_broadcast": "Sony Sports Ten 5",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031276/1797603517885598_AC26_womens_U19_final_SL_vs_INDIA_today_landscape_thumb.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031292/1797664549938972_AC26_womens_U19_final_SL_vs_INDIA_live_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797796437~acl=/*~id=77935568484258884866015866361206~hmac=859866a755dec45836cebfb10f06c4e3795c147c6ea0572a74bdfaaf35b1fea8",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797796437~acl=/*~id=77935568484258884866015866361206~hmac=859866a755dec45836cebfb10f06c4e3795c147c6ea0572a74bdfaaf35b1fea8",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797796437~acl=/*~id=77935568484258884866015866361206~hmac=859866a755dec45836cebfb10f06c4e3795c147c6ea0572a74bdfaaf35b1fea8"
     },
     {
       "match_id": "1090558161",
