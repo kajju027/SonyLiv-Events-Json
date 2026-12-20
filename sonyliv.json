@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "20/12/2026, 7:52:48 pm",
-  "total_matches": 7,
-  "live_matches": 4,
+  "updatedAt": "20/12/2026, 7:55:10 pm",
+  "total_matches": 6,
+  "live_matches": 3,
   "matches": [
-    {
-      "match_id": "live_2120303_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Sporting Club Delhi vs Churchill Brothers FC [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Network",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797824586~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b593948576d13067686cb961176ae600c1dd4f23520bb05e14e28144c3a84afe",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797824586~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b593948576d13067686cb961176ae600c1dd4f23520bb05e14e28144c3a84afe",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797824586~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b593948576d13067686cb961176ae600c1dd4f23520bb05e14e28144c3a84afe"
-    },
     {
       "match_id": "1090559960_ENG",
       "event_name": "MG Indian Super League 2026-27",
@@ -27,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797824586~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b593948576d13067686cb961176ae600c1dd4f23520bb05e14e28144c3a84afe",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797824586~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b593948576d13067686cb961176ae600c1dd4f23520bb05e14e28144c3a84afe",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797824586~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b593948576d13067686cb961176ae600c1dd4f23520bb05e14e28144c3a84afe"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797826435~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5fa3eaee9a30f0e5e3e4cf468b434b94d86d5c6b0dbaa9e43bad5edb4520d43b",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797826435~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5fa3eaee9a30f0e5e3e4cf468b434b94d86d5c6b0dbaa9e43bad5edb4520d43b",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797826435~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5fa3eaee9a30f0e5e3e4cf468b434b94d86d5c6b0dbaa9e43bad5edb4520d43b"
     },
     {
       "match_id": "1090559960_HIN",
