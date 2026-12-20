@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "20/12/2026, 4:16:58 pm",
+  "updatedAt": "20/12/2026, 4:22:08 pm",
   "total_matches": 6,
   "live_matches": 3,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031292/1797664549938972_AC26_womens_U19_final_SL_vs_INDIA_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797812010~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dc4f416b29a03371aa6eac688a80d9b175eecb54dc981af0cf841c8eb42e0d2f",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797812010~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dc4f416b29a03371aa6eac688a80d9b175eecb54dc981af0cf841c8eb42e0d2f",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797812010~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dc4f416b29a03371aa6eac688a80d9b175eecb54dc981af0cf841c8eb42e0d2f"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797813797~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64a89d4e883b8e2c9e4ebe1fd6ca5cad6eedaadb0c27b5ceb1db81eede12016f",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797813797~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64a89d4e883b8e2c9e4ebe1fd6ca5cad6eedaadb0c27b5ceb1db81eede12016f",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797813797~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64a89d4e883b8e2c9e4ebe1fd6ca5cad6eedaadb0c27b5ceb1db81eede12016f"
     },
     {
       "match_id": "1090559930_ENG",
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806708~acl=/*~id=40195212615532036666748283660943~hmac=62b636b1a12968beb0e8a735f13d5292eae258b905a0b110d53a6f52694ef971",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806708~acl=/*~id=40195212615532036666748283660943~hmac=62b636b1a12968beb0e8a735f13d5292eae258b905a0b110d53a6f52694ef971",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806708~acl=/*~id=40195212615532036666748283660943~hmac=62b636b1a12968beb0e8a735f13d5292eae258b905a0b110d53a6f52694ef971"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797813797~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64a89d4e883b8e2c9e4ebe1fd6ca5cad6eedaadb0c27b5ceb1db81eede12016f",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797813797~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64a89d4e883b8e2c9e4ebe1fd6ca5cad6eedaadb0c27b5ceb1db81eede12016f",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797813797~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64a89d4e883b8e2c9e4ebe1fd6ca5cad6eedaadb0c27b5ceb1db81eede12016f"
     },
     {
       "match_id": "1090559930_HIN",
