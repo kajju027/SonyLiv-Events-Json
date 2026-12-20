@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "20/12/2026, 4:06:44 pm",
+  "updatedAt": "20/12/2026, 4:16:58 pm",
   "total_matches": 6,
   "live_matches": 3,
   "matches": [
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806708~acl=/*~id=40195212615532036666748283660943~hmac=62b636b1a12968beb0e8a735f13d5292eae258b905a0b110d53a6f52694ef971",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806708~acl=/*~id=40195212615532036666748283660943~hmac=62b636b1a12968beb0e8a735f13d5292eae258b905a0b110d53a6f52694ef971",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806708~acl=/*~id=40195212615532036666748283660943~hmac=62b636b1a12968beb0e8a735f13d5292eae258b905a0b110d53a6f52694ef971"
     },
     {
       "match_id": "1090559930_HIN",
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806708~acl=/*~id=40195212615532036666748283660943~hmac=62b636b1a12968beb0e8a735f13d5292eae258b905a0b110d53a6f52694ef971",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806708~acl=/*~id=40195212615532036666748283660943~hmac=62b636b1a12968beb0e8a735f13d5292eae258b905a0b110d53a6f52694ef971",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806708~acl=/*~id=40195212615532036666748283660943~hmac=62b636b1a12968beb0e8a735f13d5292eae258b905a0b110d53a6f52694ef971"
     },
     {
       "match_id": "1090558161",
