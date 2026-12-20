@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "20/12/2026, 5:18:45 pm",
+  "updatedAt": "20/12/2026, 5:23:52 pm",
   "total_matches": 6,
   "live_matches": 3,
   "matches": [
-    {
-      "match_id": "1090560124_ENG",
-      "event_name": "DP World Women's U19 Asia Cup 2026",
-      "match_name": "Sri Lanka vs India - Final - 20 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031292/1797664549938972_AC26_womens_U19_final_SL_vs_INDIA_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797815592~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ad74f42eaaed978d597d1e93dfd3f8b3f2cc5a610d2e29063c8bebbb1a5e29de",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797815592~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ad74f42eaaed978d597d1e93dfd3f8b3f2cc5a610d2e29063c8bebbb1a5e29de",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797815592~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ad74f42eaaed978d597d1e93dfd3f8b3f2cc5a610d2e29063c8bebbb1a5e29de"
-    },
     {
       "match_id": "1090559930_ENG",
       "event_name": "MG Indian Super League 2026-27",
@@ -27,9 +14,22 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797815592~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ad74f42eaaed978d597d1e93dfd3f8b3f2cc5a610d2e29063c8bebbb1a5e29de",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797815592~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ad74f42eaaed978d597d1e93dfd3f8b3f2cc5a610d2e29063c8bebbb1a5e29de",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797815592~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ad74f42eaaed978d597d1e93dfd3f8b3f2cc5a610d2e29063c8bebbb1a5e29de"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797817418~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e74e37cb733b1a2a827679aacaf50684234c26d5a682d7e695f910da339e3e91",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797817418~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e74e37cb733b1a2a827679aacaf50684234c26d5a682d7e695f910da339e3e91",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797817418~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e74e37cb733b1a2a827679aacaf50684234c26d5a682d7e695f910da339e3e91"
+    },
+    {
+      "match_id": "1090560124_ENG",
+      "event_name": "DP World Women's U19 Asia Cup 2026",
+      "match_name": "Sri Lanka vs India - Final - 20 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Cricket",
+      "digital_broadcast": "Sony Sports Ten 5",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031292/1797664549938972_AC26_womens_U19_final_SL_vs_INDIA_live_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797817418~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e74e37cb733b1a2a827679aacaf50684234c26d5a682d7e695f910da339e3e91",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797817418~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e74e37cb733b1a2a827679aacaf50684234c26d5a682d7e695f910da339e3e91",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797817418~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e74e37cb733b1a2a827679aacaf50684234c26d5a682d7e695f910da339e3e91"
     },
     {
       "match_id": "1090559930_HIN",
