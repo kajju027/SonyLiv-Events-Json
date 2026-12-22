@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "22/12/2026, 7:17:59 pm",
-  "total_matches": 8,
-  "live_matches": 4,
+  "updatedAt": "22/12/2026, 7:23:06 pm",
+  "total_matches": 7,
+  "live_matches": 3,
   "matches": [
-    {
-      "match_id": "live_2120299_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Bengaluru FC vs Punjab FC [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Network",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7"
-    },
     {
       "match_id": "1090560371_ENG",
       "event_name": "MG Indian Super League 2026-27",
@@ -27,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1797997355~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=804f73ab87439b25462817ef4e9347c588b91f449b5dd5991b2814dd758f219b",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1797997355~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=804f73ab87439b25462817ef4e9347c588b91f449b5dd5991b2814dd758f219b",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1797997355~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=804f73ab87439b25462817ef4e9347c588b91f449b5dd5991b2814dd758f219b"
     },
     {
       "match_id": "1090560371_HIN",
