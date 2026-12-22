@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "22/12/2026, 4:44:20 pm",
+  "updatedAt": "22/12/2026, 4:57:32 pm",
   "total_matches": 6,
   "live_matches": 2,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797986575~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=15f9b598598dcd873dbd140f72b0c9f9489bc178def5f6f9e46b592d5bd387b5",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797986575~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=15f9b598598dcd873dbd140f72b0c9f9489bc178def5f6f9e46b592d5bd387b5",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797986575~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=15f9b598598dcd873dbd140f72b0c9f9489bc178def5f6f9e46b592d5bd387b5"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797988376~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=68d6aacff4e50fb0f05a589b5b57e54df4dcf5bb5eda87a2039cb815e30717ab",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797988376~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=68d6aacff4e50fb0f05a589b5b57e54df4dcf5bb5eda87a2039cb815e30717ab",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797988376~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=68d6aacff4e50fb0f05a589b5b57e54df4dcf5bb5eda87a2039cb815e30717ab"
     },
     {
       "match_id": "1090560295_HIN",
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797981147~acl=/*~id=49535561800505635616368122386739~hmac=534690186ff79a093c92ca9d8643dc74a300c0437e532c3f5bc7a242a66694d1",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797981147~acl=/*~id=49535561800505635616368122386739~hmac=534690186ff79a093c92ca9d8643dc74a300c0437e532c3f5bc7a242a66694d1",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797981147~acl=/*~id=49535561800505635616368122386739~hmac=534690186ff79a093c92ca9d8643dc74a300c0437e532c3f5bc7a242a66694d1"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797981753~acl=/*~id=10009528790514966626047737182028~hmac=71ac11b870fb99e476e3e7a2a21bcd7d944b16f06085503cb6d3be41ccca8dff",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797981753~acl=/*~id=10009528790514966626047737182028~hmac=71ac11b870fb99e476e3e7a2a21bcd7d944b16f06085503cb6d3be41ccca8dff",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797981753~acl=/*~id=10009528790514966626047737182028~hmac=71ac11b870fb99e476e3e7a2a21bcd7d944b16f06085503cb6d3be41ccca8dff"
     },
     {
       "match_id": "1090558161",
