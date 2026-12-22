@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "22/12/2026, 8:36:05 pm",
+  "updatedAt": "22/12/2026, 8:46:26 pm",
   "total_matches": 8,
   "live_matches": 3,
   "matches": [
@@ -27,9 +27,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797995094~acl=/*~id=34970630356337320809805581168030~hmac=fae023f5b67d2c85f92d0a02e4d2ffd8dd8bbbb393439e69921e5d7341311cc4",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797995094~acl=/*~id=34970630356337320809805581168030~hmac=fae023f5b67d2c85f92d0a02e4d2ffd8dd8bbbb393439e69921e5d7341311cc4",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797995094~acl=/*~id=34970630356337320809805581168030~hmac=fae023f5b67d2c85f92d0a02e4d2ffd8dd8bbbb393439e69921e5d7341311cc4"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797995700~acl=/*~id=17426462929426402195653906576451~hmac=892ca4f990ad6b996ea8ba9faa3f337c8b67f0cbc8a041de8fcb1f3ea4ba86ef",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797995700~acl=/*~id=17426462929426402195653906576451~hmac=892ca4f990ad6b996ea8ba9faa3f337c8b67f0cbc8a041de8fcb1f3ea4ba86ef",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797995700~acl=/*~id=17426462929426402195653906576451~hmac=892ca4f990ad6b996ea8ba9faa3f337c8b67f0cbc8a041de8fcb1f3ea4ba86ef"
     },
     {
       "match_id": "1090560371_BEN",
@@ -40,9 +40,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "BANGLA",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797995094~acl=/*~id=34970630356337320809805581168030~hmac=fae023f5b67d2c85f92d0a02e4d2ffd8dd8bbbb393439e69921e5d7341311cc4",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797995094~acl=/*~id=34970630356337320809805581168030~hmac=fae023f5b67d2c85f92d0a02e4d2ffd8dd8bbbb393439e69921e5d7341311cc4",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797995094~acl=/*~id=34970630356337320809805581168030~hmac=fae023f5b67d2c85f92d0a02e4d2ffd8dd8bbbb393439e69921e5d7341311cc4"
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797995700~acl=/*~id=17426462929426402195653906576451~hmac=892ca4f990ad6b996ea8ba9faa3f337c8b67f0cbc8a041de8fcb1f3ea4ba86ef",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797995700~acl=/*~id=17426462929426402195653906576451~hmac=892ca4f990ad6b996ea8ba9faa3f337c8b67f0cbc8a041de8fcb1f3ea4ba86ef",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797995700~acl=/*~id=17426462929426402195653906576451~hmac=892ca4f990ad6b996ea8ba9faa3f337c8b67f0cbc8a041de8fcb1f3ea4ba86ef"
     },
     {
       "match_id": "1090560491",
