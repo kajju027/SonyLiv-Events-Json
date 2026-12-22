@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "22/12/2026, 9:17:11 pm",
+  "updatedAt": "22/12/2026, 9:22:17 pm",
   "total_matches": 8,
   "live_matches": 3,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1798002739~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ccba47269fb09de4fd71b0c2b22c158f7884f6bca06b113205162f82bd9174f9",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1798002739~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ccba47269fb09de4fd71b0c2b22c158f7884f6bca06b113205162f82bd9174f9",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1798002739~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ccba47269fb09de4fd71b0c2b22c158f7884f6bca06b113205162f82bd9174f9"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1798004529~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cb07a7054f338022ea7fed8842b183fd2393776950f6704dcc67a4dd1b90765e",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1798004529~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cb07a7054f338022ea7fed8842b183fd2393776950f6704dcc67a4dd1b90765e",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1798004529~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cb07a7054f338022ea7fed8842b183fd2393776950f6704dcc67a4dd1b90765e"
     },
     {
       "match_id": "1090560371_HIN",
